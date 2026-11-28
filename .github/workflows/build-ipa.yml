@@ -17,14 +17,14 @@ jobs:
   build-unsigned-ipa:
     name: Compile Xcode project and package IPA
     runs-on: macos-15
-    timeout-minutes: 45
+    timeout-minutes: 90
     env:
       IOS_PROJECT_DIR: Build/iOS
       IOS_SCHEME: Unity-iPhone
 
     steps:
       - name: Checkout exported Xcode project
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           lfs: true
 
@@ -95,6 +95,32 @@ jobs:
             exit 1
           fi
 
+          # Unity 6000.6 may place UnityRuntime.framework in the built app.
+          # Remove it only when its executable is confirmed to be a static archive.
+          # Keep the copy in Build/iOS: Xcode needs it while linking.
+          runtime_framework="$app_path/Frameworks/UnityRuntime.framework"
+          if [[ -d "$runtime_framework" ]]; then
+            echo "--- UnityRuntime.framework contents ---"
+            ls -laR "$runtime_framework" | head -60 || true
+            runtime_binary="$runtime_framework/UnityRuntime"
+            if [[ ! -f "$runtime_binary" ]]; then
+              echo "UnityRuntime.framework exists but its executable is missing; refusing to remove it." >&2
+              exit 1
+            fi
+
+            binary_type="$(file -b "$runtime_binary")"
+            echo "UnityRuntime binary type: $binary_type"
+            if echo "$binary_type" | grep -qi "current ar archive"; then
+              echo "Confirmed static archive; removing embedded app copy before IPA packaging."
+              rm -rf "$runtime_framework"
+            else
+              echo "Not confirmed as a static archive; keeping framework in app."
+              otool -L "$runtime_binary" || true
+            fi
+          else
+            echo "No embedded UnityRuntime.framework found; nothing to remove."
+          fi
+
           package_root="$RUNNER_TEMP/VRSchoolIPARoot"
           mkdir -p "$package_root/Payload"
           ditto "$app_path" "$package_root/Payload/$(basename "$app_path")"
@@ -102,7 +128,7 @@ jobs:
           test -s "$GITHUB_WORKSPACE/App.ipa"
 
       - name: Upload unsigned IPA artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: VRSchool-unsigned-ipa
           path: App.ipa
