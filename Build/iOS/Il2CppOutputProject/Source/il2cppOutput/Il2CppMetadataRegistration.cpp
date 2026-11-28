@@ -61,6 +61,7 @@ IL2CPP_EXTERN_C RuntimeClass* MulticastDelegate_t_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Nullable_1_tCC12E6AC31BF7E862A033EBEFF48D5000D6291E6_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* PropertyInfo_t_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Random_t510268629082DA9D50D7179AD7F09443494BD11D_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ReadOnlyCollection_1_tECA443097D2D038B777BAA8AECF825AACB4E1C3E_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* RuntimeArray_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5_il2cpp_TypeInfo_var;
@@ -126,259 +127,259 @@ IL2CPP_EXTERN_C RuntimeClass* uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E_il
 
 void InitIl2CppDefaults()
 {
-	const Il2CppType* RuntimeObject_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19664);
+	const Il2CppType* RuntimeObject_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(27200);
 	RuntimeObject_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(RuntimeObject_0_0_0_var);;
 	il2cpp_defaults.object_class = RuntimeObject_il2cpp_TypeInfo_var;;
-	const Il2CppType* Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(15176);
+	const Il2CppType* Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(20379);
 	Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_0_0_0_var);;
 	il2cpp_defaults.byte_class = Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var;;
-	const Il2CppType* Void_t4861ACF8F4594C3437BB48B6E56783494B843915_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23196);
+	const Il2CppType* Void_t4861ACF8F4594C3437BB48B6E56783494B843915_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(32088);
 	Void_t4861ACF8F4594C3437BB48B6E56783494B843915_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Void_t4861ACF8F4594C3437BB48B6E56783494B843915_0_0_0_var);;
 	il2cpp_defaults.void_class = Void_t4861ACF8F4594C3437BB48B6E56783494B843915_il2cpp_TypeInfo_var;;
-	const Il2CppType* Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(15072);
+	const Il2CppType* Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(20193);
 	Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_0_0_0_var);;
 	il2cpp_defaults.boolean_class = Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var;;
-	const Il2CppType* SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21068);
+	const Il2CppType* SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(29067);
 	SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_0_0_0_var);;
 	il2cpp_defaults.sbyte_class = SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_il2cpp_TypeInfo_var;;
-	const Il2CppType* Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(18391);
+	const Il2CppType* Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(25123);
 	Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_0_0_0_var);;
 	il2cpp_defaults.int16_class = Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_il2cpp_TypeInfo_var;;
-	const Il2CppType* UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22601);
+	const Il2CppType* UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(31346);
 	UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_0_0_0_var);;
 	il2cpp_defaults.uint16_class = UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_il2cpp_TypeInfo_var;;
-	const Il2CppType* Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(18401);
+	const Il2CppType* Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(25137);
 	Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_0_0_0_var);;
 	il2cpp_defaults.int32_class = Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var;;
-	const Il2CppType* UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22615);
+	const Il2CppType* UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(31362);
 	UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_0_0_0_var);;
 	il2cpp_defaults.uint32_class = UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_il2cpp_TypeInfo_var;;
-	const Il2CppType* IntPtr_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(18450);
+	const Il2CppType* IntPtr_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(25195);
 	IntPtr_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(IntPtr_t_0_0_0_var);;
 	il2cpp_defaults.int_class = IntPtr_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* UIntPtr_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22649);
+	const Il2CppType* UIntPtr_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(31401);
 	UIntPtr_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(UIntPtr_t_0_0_0_var);;
 	il2cpp_defaults.uint_class = UIntPtr_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(18431);
+	const Il2CppType* Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(25169);
 	Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_0_0_0_var);;
 	il2cpp_defaults.int64_class = Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var;;
-	const Il2CppType* UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22634);
+	const Il2CppType* UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(31383);
 	UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_0_0_0_var);;
 	il2cpp_defaults.uint64_class = UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_il2cpp_TypeInfo_var;;
-	const Il2CppType* Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21455);
+	const Il2CppType* Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(29644);
 	Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_0_0_0_var);;
 	il2cpp_defaults.single_class = Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var;;
-	const Il2CppType* Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(16325);
+	const Il2CppType* Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22212);
 	Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_0_0_0_var);;
 	il2cpp_defaults.double_class = Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var;;
-	const Il2CppType* Char_t521A6F19B456D956AF452D926C32709DC03D6B17_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(15349);
+	const Il2CppType* Char_t521A6F19B456D956AF452D926C32709DC03D6B17_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(20635);
 	Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_0_0_0_var);;
 	il2cpp_defaults.char_class = Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var;;
-	const Il2CppType* String_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21683);
+	const Il2CppType* String_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(30070);
 	String_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(String_t_0_0_0_var);;
 	il2cpp_defaults.string_class = String_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(16561);
+	const Il2CppType* Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22583);
 	Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_0_0_0_var);;
 	il2cpp_defaults.enum_class = Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_il2cpp_TypeInfo_var;;
-	const Il2CppType* RuntimeArray_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(14611);
+	const Il2CppType* RuntimeArray_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19490);
 	RuntimeArray_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(RuntimeArray_0_0_0_var);;
 	il2cpp_defaults.array_class = RuntimeArray_il2cpp_TypeInfo_var;;
-	const Il2CppType* Delegate_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(16191);
+	const Il2CppType* Delegate_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22002);
 	Delegate_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Delegate_t_0_0_0_var);;
 	il2cpp_defaults.delegate_class = Delegate_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* MulticastDelegate_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19401);
+	const Il2CppType* MulticastDelegate_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(26781);
 	MulticastDelegate_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(MulticastDelegate_t_0_0_0_var);;
 	il2cpp_defaults.multicastdelegate_class = MulticastDelegate_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* AsyncResult_t125D959CA0F9FB74EF9F7DF4E04F15BB1B265760_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(14719);
+	const Il2CppType* AsyncResult_t125D959CA0F9FB74EF9F7DF4E04F15BB1B265760_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19648);
 	AsyncResult_t125D959CA0F9FB74EF9F7DF4E04F15BB1B265760_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(AsyncResult_t125D959CA0F9FB74EF9F7DF4E04F15BB1B265760_0_0_0_var);;
 	il2cpp_defaults.asyncresult_class = AsyncResult_t125D959CA0F9FB74EF9F7DF4E04F15BB1B265760_il2cpp_TypeInfo_var;;
-	const Il2CppType* ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19042);
+	const Il2CppType* ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(26183);
 	ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158_0_0_0_var);;
 	il2cpp_defaults.manualresetevent_class = ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158_il2cpp_TypeInfo_var;;
-	const Il2CppType* RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21063);
+	const Il2CppType* RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(29059);
 	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B_0_0_0_var);;
 	il2cpp_defaults.typehandle_class = RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B_il2cpp_TypeInfo_var;;
-	const Il2CppType* RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21027);
+	const Il2CppType* RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(29021);
 	RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5_0_0_0_var);;
 	il2cpp_defaults.fieldhandle_class = RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5_il2cpp_TypeInfo_var;;
-	const Il2CppType* RuntimeMethodHandle_tB35B96E97214DCBE20B0B02B1E687884B34680B2_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21041);
+	const Il2CppType* RuntimeMethodHandle_tB35B96E97214DCBE20B0B02B1E687884B34680B2_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(29036);
 	RuntimeMethodHandle_tB35B96E97214DCBE20B0B02B1E687884B34680B2_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(RuntimeMethodHandle_tB35B96E97214DCBE20B0B02B1E687884B34680B2_0_0_0_var);;
 	il2cpp_defaults.methodhandle_class = RuntimeMethodHandle_tB35B96E97214DCBE20B0B02B1E687884B34680B2_il2cpp_TypeInfo_var;;
-	const Il2CppType* Type_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22456);
+	const Il2CppType* Type_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(31156);
 	Type_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Type_t_0_0_0_var);;
 	il2cpp_defaults.systemtype_class = Type_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* MonoType_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19335);
+	const Il2CppType* MonoType_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(26709);
 	MonoType_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(MonoType_t_0_0_0_var);;
 	il2cpp_defaults.monotype_class = MonoType_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* Exception_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(16702);
+	const Il2CppType* Exception_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22759);
 	Exception_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Exception_t_0_0_0_var);;
 	il2cpp_defaults.exception_class = Exception_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* ThreadAbortException_tCA1833E5D49782387EDF3BDCBDB90597B273F3C4_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22274);
+	const Il2CppType* ThreadAbortException_tCA1833E5D49782387EDF3BDCBDB90597B273F3C4_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(30836);
 	ThreadAbortException_tCA1833E5D49782387EDF3BDCBDB90597B273F3C4_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(ThreadAbortException_tCA1833E5D49782387EDF3BDCBDB90597B273F3C4_0_0_0_var);;
 	il2cpp_defaults.threadabortexception_class = ThreadAbortException_tCA1833E5D49782387EDF3BDCBDB90597B273F3C4_il2cpp_TypeInfo_var;;
-	const Il2CppType* Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22270);
+	const Il2CppType* Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(30831);
 	Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F_0_0_0_var);;
 	il2cpp_defaults.thread_class = Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F_il2cpp_TypeInfo_var;;
-	const Il2CppType* InternalThread_tF40B7BFCBD60C82BD8475A22FF5186CA10293687_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(18535);
+	const Il2CppType* InternalThread_tF40B7BFCBD60C82BD8475A22FF5186CA10293687_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(25287);
 	InternalThread_tF40B7BFCBD60C82BD8475A22FF5186CA10293687_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(InternalThread_tF40B7BFCBD60C82BD8475A22FF5186CA10293687_0_0_0_var);;
 	il2cpp_defaults.internal_thread_class = InternalThread_tF40B7BFCBD60C82BD8475A22FF5186CA10293687_il2cpp_TypeInfo_var;;
-	const Il2CppType* AppDomain_tFF7010567CBABAEEA7BB19835234D6485E16AD5F_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(14585);
+	const Il2CppType* AppDomain_tFF7010567CBABAEEA7BB19835234D6485E16AD5F_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19447);
 	AppDomain_tFF7010567CBABAEEA7BB19835234D6485E16AD5F_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(AppDomain_tFF7010567CBABAEEA7BB19835234D6485E16AD5F_0_0_0_var);;
 	il2cpp_defaults.appdomain_class = AppDomain_tFF7010567CBABAEEA7BB19835234D6485E16AD5F_il2cpp_TypeInfo_var;;
-	const Il2CppType* AppDomainSetup_tCECBEFD01C102F2D0027CBB0C071FA66B87803C4_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(14587);
+	const Il2CppType* AppDomainSetup_tCECBEFD01C102F2D0027CBB0C071FA66B87803C4_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19449);
 	AppDomainSetup_tCECBEFD01C102F2D0027CBB0C071FA66B87803C4_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(AppDomainSetup_tCECBEFD01C102F2D0027CBB0C071FA66B87803C4_0_0_0_var);;
 	il2cpp_defaults.appdomain_setup_class = AppDomainSetup_tCECBEFD01C102F2D0027CBB0C071FA66B87803C4_il2cpp_TypeInfo_var;;
-	const Il2CppType* MemberInfo_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19136);
+	const Il2CppType* MemberInfo_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(26306);
 	MemberInfo_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(MemberInfo_t_0_0_0_var);;
 	il2cpp_defaults.member_info_class = MemberInfo_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* FieldInfo_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(16821);
+	const Il2CppType* FieldInfo_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22951);
 	FieldInfo_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(FieldInfo_t_0_0_0_var);;
 	il2cpp_defaults.field_info_class = FieldInfo_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* MethodInfo_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19272);
+	const Il2CppType* MethodInfo_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(26504);
 	MethodInfo_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(MethodInfo_t_0_0_0_var);;
 	il2cpp_defaults.method_info_class = MethodInfo_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* PropertyInfo_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(20350);
+	const Il2CppType* PropertyInfo_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(28091);
 	PropertyInfo_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(PropertyInfo_t_0_0_0_var);;
 	il2cpp_defaults.property_info_class = PropertyInfo_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* EventInfo_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(16654);
+	const Il2CppType* EventInfo_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22706);
 	EventInfo_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(EventInfo_t_0_0_0_var);;
 	il2cpp_defaults.event_info_class = EventInfo_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* StringBuilder_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21705);
+	const Il2CppType* StringBuilder_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(30094);
 	StringBuilder_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(StringBuilder_t_0_0_0_var);;
 	il2cpp_defaults.stringbuilder_class = StringBuilder_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* StackFrame_tB901270D6679ED5D24D872C25D4AD053F22F3443_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21599);
+	const Il2CppType* StackFrame_tB901270D6679ED5D24D872C25D4AD053F22F3443_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(29943);
 	StackFrame_tB901270D6679ED5D24D872C25D4AD053F22F3443_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(StackFrame_tB901270D6679ED5D24D872C25D4AD053F22F3443_0_0_0_var);;
 	il2cpp_defaults.stack_frame_class = StackFrame_tB901270D6679ED5D24D872C25D4AD053F22F3443_il2cpp_TypeInfo_var;;
-	const Il2CppType* Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19056);
+	const Il2CppType* Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(26201);
 	Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_0_0_0_var);;
 	il2cpp_defaults.marshal_class = Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var;;
-	const Il2CppType* TypedReference_tF20A82297BED597FD80BDA0E41F74746B0FD642B_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22524);
+	const Il2CppType* TypedReference_tF20A82297BED597FD80BDA0E41F74746B0FD642B_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(31267);
 	TypedReference_tF20A82297BED597FD80BDA0E41F74746B0FD642B_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(TypedReference_tF20A82297BED597FD80BDA0E41F74746B0FD642B_0_0_0_var);;
 	il2cpp_defaults.typed_reference_class = TypedReference_tF20A82297BED597FD80BDA0E41F74746B0FD642B_il2cpp_TypeInfo_var;;
-	const Il2CppType* IList_1_t8C7C301DAF6E4E4DFA7504EF93E6E2C93AB33AE7_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(17848);
+	const Il2CppType* IList_1_t8C7C301DAF6E4E4DFA7504EF93E6E2C93AB33AE7_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(24384);
 	IList_1_t8C7C301DAF6E4E4DFA7504EF93E6E2C93AB33AE7_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(IList_1_t8C7C301DAF6E4E4DFA7504EF93E6E2C93AB33AE7_0_0_0_var);;
 	il2cpp_defaults.generic_ilist_class = IList_1_t8C7C301DAF6E4E4DFA7504EF93E6E2C93AB33AE7_il2cpp_TypeInfo_var;;
-	const Il2CppType* ICollection_1_tB47DDF469B770957C5467EC2DBDED44B2DD613DB_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(17659);
+	const Il2CppType* ICollection_1_tB47DDF469B770957C5467EC2DBDED44B2DD613DB_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(24121);
 	ICollection_1_tB47DDF469B770957C5467EC2DBDED44B2DD613DB_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(ICollection_1_tB47DDF469B770957C5467EC2DBDED44B2DD613DB_0_0_0_var);;
 	il2cpp_defaults.generic_icollection_class = ICollection_1_tB47DDF469B770957C5467EC2DBDED44B2DD613DB_il2cpp_TypeInfo_var;;
-	const Il2CppType* IEnumerable_1_t6D39F4BC58A66D98BCEB112169CFDE48809FC555_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(17746);
+	const Il2CppType* IEnumerable_1_t6D39F4BC58A66D98BCEB112169CFDE48809FC555_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(24259);
 	IEnumerable_1_t6D39F4BC58A66D98BCEB112169CFDE48809FC555_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(IEnumerable_1_t6D39F4BC58A66D98BCEB112169CFDE48809FC555_0_0_0_var);;
 	il2cpp_defaults.generic_ienumerable_class = IEnumerable_1_t6D39F4BC58A66D98BCEB112169CFDE48809FC555_il2cpp_TypeInfo_var;;
-	const Il2CppType* IReadOnlyList_1_t992B8E3608F416F7F4906847A1005FD10A101A57_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(17982);
+	const Il2CppType* IReadOnlyList_1_t992B8E3608F416F7F4906847A1005FD10A101A57_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(24564);
 	IReadOnlyList_1_t992B8E3608F416F7F4906847A1005FD10A101A57_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(IReadOnlyList_1_t992B8E3608F416F7F4906847A1005FD10A101A57_0_0_0_var);;
 	il2cpp_defaults.generic_ireadonlylist_class = IReadOnlyList_1_t992B8E3608F416F7F4906847A1005FD10A101A57_il2cpp_TypeInfo_var;;
-	const Il2CppType* IReadOnlyCollection_1_t60DE5F929F49FC3DBD6AA43FA67D366F82560A51_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(17980);
+	const Il2CppType* IReadOnlyCollection_1_t60DE5F929F49FC3DBD6AA43FA67D366F82560A51_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(24562);
 	IReadOnlyCollection_1_t60DE5F929F49FC3DBD6AA43FA67D366F82560A51_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(IReadOnlyCollection_1_t60DE5F929F49FC3DBD6AA43FA67D366F82560A51_0_0_0_var);;
 	il2cpp_defaults.generic_ireadonlycollection_class = IReadOnlyCollection_1_t60DE5F929F49FC3DBD6AA43FA67D366F82560A51_il2cpp_TypeInfo_var;;
-	const Il2CppType* ReadOnlyCollection_1_tECA443097D2D038B777BAA8AECF825AACB4E1C3E_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(20535);
+	const Il2CppType* ReadOnlyCollection_1_tECA443097D2D038B777BAA8AECF825AACB4E1C3E_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(28360);
 	ReadOnlyCollection_1_tECA443097D2D038B777BAA8AECF825AACB4E1C3E_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(ReadOnlyCollection_1_tECA443097D2D038B777BAA8AECF825AACB4E1C3E_0_0_0_var);;
 	il2cpp_defaults.generic_readonlycollection_class = ReadOnlyCollection_1_tECA443097D2D038B777BAA8AECF825AACB4E1C3E_il2cpp_TypeInfo_var;;
-	const Il2CppType* RuntimeType_tB1A69257E7A00D07AB0CABD8D5BA7D83E0DC9EC1_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21058);
+	const Il2CppType* RuntimeType_tB1A69257E7A00D07AB0CABD8D5BA7D83E0DC9EC1_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(29054);
 	RuntimeType_tB1A69257E7A00D07AB0CABD8D5BA7D83E0DC9EC1_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(RuntimeType_tB1A69257E7A00D07AB0CABD8D5BA7D83E0DC9EC1_0_0_0_var);;
 	il2cpp_defaults.runtimetype_class = RuntimeType_tB1A69257E7A00D07AB0CABD8D5BA7D83E0DC9EC1_il2cpp_TypeInfo_var;;
-	const Il2CppType* Nullable_1_tCC12E6AC31BF7E862A033EBEFF48D5000D6291E6_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19645);
+	const Il2CppType* Nullable_1_tCC12E6AC31BF7E862A033EBEFF48D5000D6291E6_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(27176);
 	Nullable_1_tCC12E6AC31BF7E862A033EBEFF48D5000D6291E6_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Nullable_1_tCC12E6AC31BF7E862A033EBEFF48D5000D6291E6_0_0_0_var);;
 	il2cpp_defaults.generic_nullable_class = Nullable_1_tCC12E6AC31BF7E862A033EBEFF48D5000D6291E6_il2cpp_TypeInfo_var;;
-	const Il2CppType* Il2CppComObject_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23405);
+	const Il2CppType* Il2CppComObject_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33021);
 	Il2CppComObject_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Il2CppComObject_0_0_0_var);;
 	il2cpp_defaults.il2cpp_com_object_class = Il2CppComObject_il2cpp_TypeInfo_var;;
-	const Il2CppType* Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(14749);
+	const Il2CppType* Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19693);
 	Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA_0_0_0_var);;
 	il2cpp_defaults.attribute_class = Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA_il2cpp_TypeInfo_var;;
-	const Il2CppType* CustomAttributeData_tC851BE158358D5CFB283E630148B10B7685DDC95_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(15847);
+	const Il2CppType* CustomAttributeData_tC851BE158358D5CFB283E630148B10B7685DDC95_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21380);
 	CustomAttributeData_tC851BE158358D5CFB283E630148B10B7685DDC95_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(CustomAttributeData_tC851BE158358D5CFB283E630148B10B7685DDC95_0_0_0_var);;
 	il2cpp_defaults.customattribute_data_class = CustomAttributeData_tC851BE158358D5CFB283E630148B10B7685DDC95_il2cpp_TypeInfo_var;;
-	const Il2CppType* CustomAttributeTypedArgument_tAAA19ADE66B16A67D030C8C67D7ADB29A7BEC75F_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(15851);
+	const Il2CppType* CustomAttributeTypedArgument_tAAA19ADE66B16A67D030C8C67D7ADB29A7BEC75F_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21384);
 	CustomAttributeTypedArgument_tAAA19ADE66B16A67D030C8C67D7ADB29A7BEC75F_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(CustomAttributeTypedArgument_tAAA19ADE66B16A67D030C8C67D7ADB29A7BEC75F_0_0_0_var);;
 	il2cpp_defaults.customattribute_typed_argument_class = CustomAttributeTypedArgument_tAAA19ADE66B16A67D030C8C67D7ADB29A7BEC75F_il2cpp_TypeInfo_var;;
-	const Il2CppType* CustomAttributeNamedArgument_t4EC1C2BB9943BEB7E77AC0870BE2A899E23B4E02_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(15850);
+	const Il2CppType* CustomAttributeNamedArgument_t4EC1C2BB9943BEB7E77AC0870BE2A899E23B4E02_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21383);
 	CustomAttributeNamedArgument_t4EC1C2BB9943BEB7E77AC0870BE2A899E23B4E02_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(CustomAttributeNamedArgument_t4EC1C2BB9943BEB7E77AC0870BE2A899E23B4E02_0_0_0_var);;
 	il2cpp_defaults.customattribute_named_argument_class = CustomAttributeNamedArgument_t4EC1C2BB9943BEB7E77AC0870BE2A899E23B4E02_il2cpp_TypeInfo_var;;
-	const Il2CppType* Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23080);
+	const Il2CppType* Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(31958);
 	Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7_0_0_0_var);;
 	il2cpp_defaults.version = Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7_il2cpp_TypeInfo_var;;
-	const Il2CppType* CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(15828);
+	const Il2CppType* CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21353);
 	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_0_0_0_var);;
 	il2cpp_defaults.culture_info = CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var;;
-	const Il2CppType* MonoAsyncCall_t4CB32CAF9A2C648A4A35E0D921CE0A886B5D1A37_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19314);
+	const Il2CppType* MonoAsyncCall_t4CB32CAF9A2C648A4A35E0D921CE0A886B5D1A37_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(26594);
 	MonoAsyncCall_t4CB32CAF9A2C648A4A35E0D921CE0A886B5D1A37_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(MonoAsyncCall_t4CB32CAF9A2C648A4A35E0D921CE0A886B5D1A37_0_0_0_var);;
 	il2cpp_defaults.async_call_class = MonoAsyncCall_t4CB32CAF9A2C648A4A35E0D921CE0A886B5D1A37_il2cpp_TypeInfo_var;;
-	const Il2CppType* Assembly_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(14642);
+	const Il2CppType* Assembly_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19539);
 	Assembly_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Assembly_t_0_0_0_var);;
 	il2cpp_defaults.assembly_class = Assembly_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* AssemblyName_t555F1570F523D87D970C6E7F27B1B44C83EADDD2_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(14674);
+	const Il2CppType* AssemblyName_t555F1570F523D87D970C6E7F27B1B44C83EADDD2_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19571);
 	AssemblyName_t555F1570F523D87D970C6E7F27B1B44C83EADDD2_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(AssemblyName_t555F1570F523D87D970C6E7F27B1B44C83EADDD2_0_0_0_var);;
 	il2cpp_defaults.assembly_name_class = AssemblyName_t555F1570F523D87D970C6E7F27B1B44C83EADDD2_il2cpp_TypeInfo_var;;
-	const Il2CppType* RuntimeParameterInfo_t0C8C14C491041796009E3A30CCD0D37DA941ED8F_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21046);
+	const Il2CppType* RuntimeParameterInfo_t0C8C14C491041796009E3A30CCD0D37DA941ED8F_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(29042);
 	RuntimeParameterInfo_t0C8C14C491041796009E3A30CCD0D37DA941ED8F_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(RuntimeParameterInfo_t0C8C14C491041796009E3A30CCD0D37DA941ED8F_0_0_0_var);;
 	il2cpp_defaults.parameter_info_class = RuntimeParameterInfo_t0C8C14C491041796009E3A30CCD0D37DA941ED8F_il2cpp_TypeInfo_var;;
-	const Il2CppType* Module_tABB9217F7F2BA3E0F4277D03C2B234A7313BB8D0_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19309);
+	const Il2CppType* Module_tABB9217F7F2BA3E0F4277D03C2B234A7313BB8D0_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(26587);
 	Module_tABB9217F7F2BA3E0F4277D03C2B234A7313BB8D0_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Module_tABB9217F7F2BA3E0F4277D03C2B234A7313BB8D0_0_0_0_var);;
 	il2cpp_defaults.module_class = Module_tABB9217F7F2BA3E0F4277D03C2B234A7313BB8D0_il2cpp_TypeInfo_var;;
-	const Il2CppType* DBNull_t33A9BF6787D27894A593CF4A5E58B8DDC63BBEFC_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(15870);
+	const Il2CppType* DBNull_t33A9BF6787D27894A593CF4A5E58B8DDC63BBEFC_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21406);
 	DBNull_t33A9BF6787D27894A593CF4A5E58B8DDC63BBEFC_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(DBNull_t33A9BF6787D27894A593CF4A5E58B8DDC63BBEFC_0_0_0_var);;
 	il2cpp_defaults.dbnull_class = DBNull_t33A9BF6787D27894A593CF4A5E58B8DDC63BBEFC_il2cpp_TypeInfo_var;;
-	const Il2CppType* ErrorWrapper_t86999EA11FB05096A6F89648BA1C23D9E0D0B2E2_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(16580);
+	const Il2CppType* ErrorWrapper_t86999EA11FB05096A6F89648BA1C23D9E0D0B2E2_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(22624);
 	ErrorWrapper_t86999EA11FB05096A6F89648BA1C23D9E0D0B2E2_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(ErrorWrapper_t86999EA11FB05096A6F89648BA1C23D9E0D0B2E2_0_0_0_var);;
 	il2cpp_defaults.error_wrapper_class = ErrorWrapper_t86999EA11FB05096A6F89648BA1C23D9E0D0B2E2_il2cpp_TypeInfo_var;;
-	const Il2CppType* Missing_tBAC3F9AF8F9FBFDE4BFBC5971E89EB4CC4CA6CAA_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19293);
+	const Il2CppType* Missing_tBAC3F9AF8F9FBFDE4BFBC5971E89EB4CC4CA6CAA_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(26532);
 	Missing_tBAC3F9AF8F9FBFDE4BFBC5971E89EB4CC4CA6CAA_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Missing_tBAC3F9AF8F9FBFDE4BFBC5971E89EB4CC4CA6CAA_0_0_0_var);;
 	il2cpp_defaults.missing_class = Missing_tBAC3F9AF8F9FBFDE4BFBC5971E89EB4CC4CA6CAA_il2cpp_TypeInfo_var;;
-	const Il2CppType* ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23002);
+	const Il2CppType* ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(31863);
 	ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_0_0_0_var);;
 	il2cpp_defaults.value_type_class = ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_il2cpp_TypeInfo_var;;
-	const Il2CppType* Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(21664);
+	const Il2CppType* Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(30043);
 	Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE_0_0_0_var);;
 	il2cpp_defaults.stream_class = Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE_il2cpp_TypeInfo_var;;
-	const Il2CppType* _ThreadPoolWaitCallback_t45FCDF538D93A6F6B71058ABCD12E5BDE2474EB7_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23395);
+	const Il2CppType* _ThreadPoolWaitCallback_t45FCDF538D93A6F6B71058ABCD12E5BDE2474EB7_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33011);
 	_ThreadPoolWaitCallback_t45FCDF538D93A6F6B71058ABCD12E5BDE2474EB7_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(_ThreadPoolWaitCallback_t45FCDF538D93A6F6B71058ABCD12E5BDE2474EB7_0_0_0_var);;
 	il2cpp_defaults.threadpool_wait_callback_class = _ThreadPoolWaitCallback_t45FCDF538D93A6F6B71058ABCD12E5BDE2474EB7_il2cpp_TypeInfo_var;;
-	const Il2CppType* MonoMethodMessage_t0A062C5351332ED078EDDF6FA38A87B0A7B5A601_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(19328);
+	const Il2CppType* MonoMethodMessage_t0A062C5351332ED078EDDF6FA38A87B0A7B5A601_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(26677);
 	MonoMethodMessage_t0A062C5351332ED078EDDF6FA38A87B0A7B5A601_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(MonoMethodMessage_t0A062C5351332ED078EDDF6FA38A87B0A7B5A601_0_0_0_var);;
 	il2cpp_defaults.mono_method_message_class = MonoMethodMessage_t0A062C5351332ED078EDDF6FA38A87B0A7B5A601_il2cpp_TypeInfo_var;;
-	const Il2CppType* KeyValuePair_2_t6B67F15F63BF2F3C9BF0458C0AA16F217BE189F0_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(18639);
+	const Il2CppType* KeyValuePair_2_t6B67F15F63BF2F3C9BF0458C0AA16F217BE189F0_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(25598);
 	KeyValuePair_2_t6B67F15F63BF2F3C9BF0458C0AA16F217BE189F0_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(KeyValuePair_2_t6B67F15F63BF2F3C9BF0458C0AA16F217BE189F0_0_0_0_var);;
 	il2cpp_defaults.key_value_pair_class = KeyValuePair_2_t6B67F15F63BF2F3C9BF0458C0AA16F217BE189F0_il2cpp_TypeInfo_var;;
-	const Il2CppType* Guid_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(17442);
+	const Il2CppType* Guid_t_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23786);
 	Guid_t_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Guid_t_0_0_0_var);;
 	il2cpp_defaults.system_guid_class = Guid_t_il2cpp_TypeInfo_var;;
-	const Il2CppType* __Il2CppSByteEnum_t0E82FB96D75E68A0D751E4D746DB84908DE2C1C0_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23411);
+	const Il2CppType* __Il2CppSByteEnum_t0E82FB96D75E68A0D751E4D746DB84908DE2C1C0_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33027);
 	__Il2CppSByteEnum_t0E82FB96D75E68A0D751E4D746DB84908DE2C1C0_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(__Il2CppSByteEnum_t0E82FB96D75E68A0D751E4D746DB84908DE2C1C0_0_0_0_var);;
 	il2cpp_defaults.sbyte_shared_enum = __Il2CppSByteEnum_t0E82FB96D75E68A0D751E4D746DB84908DE2C1C0_il2cpp_TypeInfo_var;;
-	const Il2CppType* __Il2CppInt16Enum_t5F2344D652FE6E1156C697C9B7ECD76C07794977_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23408);
+	const Il2CppType* __Il2CppInt16Enum_t5F2344D652FE6E1156C697C9B7ECD76C07794977_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33024);
 	__Il2CppInt16Enum_t5F2344D652FE6E1156C697C9B7ECD76C07794977_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(__Il2CppInt16Enum_t5F2344D652FE6E1156C697C9B7ECD76C07794977_0_0_0_var);;
 	il2cpp_defaults.int16_shared_enum = __Il2CppInt16Enum_t5F2344D652FE6E1156C697C9B7ECD76C07794977_il2cpp_TypeInfo_var;;
-	const Il2CppType* __Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23409);
+	const Il2CppType* __Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33025);
 	__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_0_0_0_var);;
 	il2cpp_defaults.int32_shared_enum = __Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_il2cpp_TypeInfo_var;;
-	const Il2CppType* __Il2CppInt64Enum_t9CDD96B05BB77900F008EA482090C5179922009A_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23410);
+	const Il2CppType* __Il2CppInt64Enum_t9CDD96B05BB77900F008EA482090C5179922009A_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33026);
 	__Il2CppInt64Enum_t9CDD96B05BB77900F008EA482090C5179922009A_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(__Il2CppInt64Enum_t9CDD96B05BB77900F008EA482090C5179922009A_0_0_0_var);;
 	il2cpp_defaults.int64_shared_enum = __Il2CppInt64Enum_t9CDD96B05BB77900F008EA482090C5179922009A_il2cpp_TypeInfo_var;;
-	const Il2CppType* __Il2CppByteEnum_t68E018163828EBAE5DA154A7FDE684D7ADCFA809_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23403);
+	const Il2CppType* __Il2CppByteEnum_t68E018163828EBAE5DA154A7FDE684D7ADCFA809_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33019);
 	__Il2CppByteEnum_t68E018163828EBAE5DA154A7FDE684D7ADCFA809_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(__Il2CppByteEnum_t68E018163828EBAE5DA154A7FDE684D7ADCFA809_0_0_0_var);;
 	il2cpp_defaults.byte_shared_enum = __Il2CppByteEnum_t68E018163828EBAE5DA154A7FDE684D7ADCFA809_il2cpp_TypeInfo_var;;
-	const Il2CppType* __Il2CppUInt16Enum_t952C1A107C8EDA0C3F0A40A658CD32B7DEFAE3F7_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23412);
+	const Il2CppType* __Il2CppUInt16Enum_t952C1A107C8EDA0C3F0A40A658CD32B7DEFAE3F7_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33028);
 	__Il2CppUInt16Enum_t952C1A107C8EDA0C3F0A40A658CD32B7DEFAE3F7_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(__Il2CppUInt16Enum_t952C1A107C8EDA0C3F0A40A658CD32B7DEFAE3F7_0_0_0_var);;
 	il2cpp_defaults.uint16_shared_enum = __Il2CppUInt16Enum_t952C1A107C8EDA0C3F0A40A658CD32B7DEFAE3F7_il2cpp_TypeInfo_var;;
-	const Il2CppType* __Il2CppUInt32Enum_t030A7AC35A8339F4C1125239BA7E0DF352914770_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23413);
+	const Il2CppType* __Il2CppUInt32Enum_t030A7AC35A8339F4C1125239BA7E0DF352914770_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33029);
 	__Il2CppUInt32Enum_t030A7AC35A8339F4C1125239BA7E0DF352914770_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(__Il2CppUInt32Enum_t030A7AC35A8339F4C1125239BA7E0DF352914770_0_0_0_var);;
 	il2cpp_defaults.uint32_shared_enum = __Il2CppUInt32Enum_t030A7AC35A8339F4C1125239BA7E0DF352914770_il2cpp_TypeInfo_var;;
-	const Il2CppType* __Il2CppUInt64Enum_tC9395309B06F7AB1E670A7E4884464EC4BD71C6E_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23414);
+	const Il2CppType* __Il2CppUInt64Enum_tC9395309B06F7AB1E670A7E4884464EC4BD71C6E_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33030);
 	__Il2CppUInt64Enum_tC9395309B06F7AB1E670A7E4884464EC4BD71C6E_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(__Il2CppUInt64Enum_tC9395309B06F7AB1E670A7E4884464EC4BD71C6E_0_0_0_var);;
 	il2cpp_defaults.uint64_shared_enum = __Il2CppUInt64Enum_tC9395309B06F7AB1E670A7E4884464EC4BD71C6E_il2cpp_TypeInfo_var;;
-	const Il2CppType* Il2CppSharedGenericObject_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23399);
+	const Il2CppType* Il2CppSharedGenericObject_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33015);
 	Il2CppSharedGenericObject_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Il2CppSharedGenericObject_0_0_0_var);;
 	il2cpp_defaults.il2cpp_shared_object_type = Il2CppSharedGenericObject_il2cpp_TypeInfo_var;;
-	const Il2CppType* Il2CppFullySharedGenericAny_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23407);
+	const Il2CppType* Il2CppFullySharedGenericAny_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33023);
 	Il2CppFullySharedGenericAny_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Il2CppFullySharedGenericAny_0_0_0_var);;
 	il2cpp_defaults.il2cpp_fully_shared_type = Il2CppFullySharedGenericAny_il2cpp_TypeInfo_var;;
-	const Il2CppType* Il2CppFullySharedGenericStruct_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(23406);
+	const Il2CppType* Il2CppFullySharedGenericStruct_0_0_0_var = il2cpp::vm::GlobalMetadata::GetIl2CppTypeFromIndex(33022);
 	Il2CppFullySharedGenericStruct_il2cpp_TypeInfo_var = il2cpp::vm::GlobalMetadata::GetTypeInfoFromType(Il2CppFullySharedGenericStruct_0_0_0_var);;
 	il2cpp_defaults.il2cpp_fully_shared_struct_type = Il2CppFullySharedGenericStruct_il2cpp_TypeInfo_var;;
 	il2cpp::vm::GlobalMetadata::InitializeRuntimeMetadata((uintptr_t*)&VoidU2A_t104EAEFBD2D237A8C29618913DA9B4D99355E965_il2cpp_TypeInfo_var, false);
 	il2cpp_defaults.void_ptr_class = VoidU2A_t104EAEFBD2D237A8C29618913DA9B4D99355E965_il2cpp_TypeInfo_var;;
 }
-RuntimeClass** g_alwaysInitMetadataUsages[115] = 
+RuntimeClass** g_alwaysInitMetadataUsages[116] = 
 {
 	&AppDomain_tFF7010567CBABAEEA7BB19835234D6485E16AD5F_il2cpp_TypeInfo_var,
 	&AppDomainSetup_tCECBEFD01C102F2D0027CBB0C071FA66B87803C4_il2cpp_TypeInfo_var,
@@ -465,6 +466,7 @@ RuntimeClass** g_alwaysInitMetadataUsages[115] =
 	&__Il2CppUInt32Enum_t030A7AC35A8339F4C1125239BA7E0DF352914770_il2cpp_TypeInfo_var,
 	&__Il2CppUInt64Enum_tC9395309B06F7AB1E670A7E4884464EC4BD71C6E_il2cpp_TypeInfo_var,
 	&MinMaxAABB_tF3A111090F3E90F2FCEB97F04E4F189AE8B15E2B_il2cpp_TypeInfo_var,
+	&Random_t510268629082DA9D50D7179AD7F09443494BD11D_il2cpp_TypeInfo_var,
 	&bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394_il2cpp_TypeInfo_var,
 	&bool3_t441AC74ECEF37A02C7F99EEE17436B76FCF27B02_il2cpp_TypeInfo_var,
 	&bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A_il2cpp_TypeInfo_var,
@@ -504,18 +506,18 @@ IL2CPP_EXTERN_C const Il2CppTypeDefinitionSizes* g_Il2CppTypeDefinitionSizesTabl
 IL2CPP_EXTERN_C const Il2CppMetadataRegistration g_MetadataRegistration;
 const Il2CppMetadataRegistration g_MetadataRegistration = 
 {
-	10092,
+	13663,
 	g_Il2CppGenericTypes,
-	7437,
+	10201,
 	g_Il2CppGenericInstTable,
-	30366,
+	43522,
 	g_Il2CppTypeTable,
-	8310,
+	13061,
 	g_FieldOffsetTable,
-	8310,
+	13061,
 	g_Il2CppTypeDefinitionSizesTable,
 	0,
 	NULL,
-	115,
+	116,
 	g_alwaysInitMetadataUsages,
 };

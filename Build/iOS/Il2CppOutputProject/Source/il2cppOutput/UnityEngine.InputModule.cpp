@@ -1127,7 +1127,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeInputSystem_UnityEngineInternal_In
 		L_3 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_2, NULL);
 		NullCheck(L_3);
 		Assembly_t* L_4;
-		L_4 = VirtualFuncInvoker0< Assembly_t* >::Invoke(27, L_3);
+		L_4 = VirtualFuncInvoker0< Assembly_t* >::Invoke(28, L_3);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = ((U3CU3EO_t29A700AA7FE0E0F1CEDD53078C00181E01BCE773_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3EO_t29A700AA7FE0E0F1CEDD53078C00181E01BCE773_il2cpp_TypeInfo_var))->___U3C0U3E__Clear;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = L_5;
 		if (L_6)

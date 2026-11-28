@@ -9123,7 +9123,7 @@ CATCH_002a_1:
 				L_10 = il2cpp_codegen_object_get_type(L_9);
 				NullCheck(L_10);
 				String_t* L_11;
-				L_11 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_10);
+				L_11 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_10);
 				Exception_t* L_12 = V_3;
 				NullCheck(L_12);
 				String_t* L_13;
@@ -9292,7 +9292,7 @@ CATCH_0045_1:
 				L_16 = il2cpp_codegen_object_get_type(L_15);
 				NullCheck(L_16);
 				String_t* L_17;
-				L_17 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_16);
+				L_17 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_16);
 				Exception_t* L_18 = V_6;
 				NullCheck(L_18);
 				String_t* L_19;
@@ -10186,7 +10186,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool APIUpdaterRuntimeHelpers_GetMovedFromAtt
 		L_5 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_4, NULL);
 		NullCheck(L_3);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6;
-		L_6 = VirtualFuncInvoker2< ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*, Type_t*, bool >::Invoke(13, L_3, L_5, (bool)0);
+		L_6 = VirtualFuncInvoker2< ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*, Type_t*, bool >::Invoke(14, L_3, L_5, (bool)0);
 		V_0 = L_6;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_7 = V_0;
 		NullCheck(L_7);
@@ -10256,7 +10256,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool APIUpdaterRuntimeHelpers_GetObsoleteType
 		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
 		NullCheck(L_0);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3;
-		L_3 = VirtualFuncInvoker2< ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*, Type_t*, bool >::Invoke(13, L_0, L_2, (bool)0);
+		L_3 = VirtualFuncInvoker2< ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*, Type_t*, bool >::Invoke(14, L_0, L_2, (bool)0);
 		V_0 = L_3;
 		String_t** L_4 = ___1_assemblyName;
 		*(((RuntimeObject**)L_4)) = NULL;
@@ -10399,10 +10399,10 @@ IL_00b3:
 		Type_t* L_41 = ___0_sourceType;
 		NullCheck(L_41);
 		Assembly_t* L_42;
-		L_42 = VirtualFuncInvoker0< Assembly_t* >::Invoke(27, L_41);
+		L_42 = VirtualFuncInvoker0< Assembly_t* >::Invoke(28, L_41);
 		NullCheck(L_42);
 		AssemblyName_t555F1570F523D87D970C6E7F27B1B44C83EADDD2* L_43;
-		L_43 = VirtualFuncInvoker0< AssemblyName_t555F1570F523D87D970C6E7F27B1B44C83EADDD2* >::Invoke(17, L_42);
+		L_43 = VirtualFuncInvoker0< AssemblyName_t555F1570F523D87D970C6E7F27B1B44C83EADDD2* >::Invoke(19, L_42);
 		NullCheck(L_43);
 		String_t* L_44;
 		L_44 = AssemblyName_get_Name_m7899B9B3F289EEBAF62AEAB51D1CA91DA92C4E6A_inline(L_43, NULL);
@@ -10475,7 +10475,7 @@ IL_010b:
 		Type_t* L_62 = ___0_sourceType;
 		NullCheck(L_62);
 		String_t* L_63;
-		L_63 = VirtualFuncInvoker0< String_t* >::Invoke(24, L_62);
+		L_63 = VirtualFuncInvoker0< String_t* >::Invoke(25, L_62);
 		*(((RuntimeObject**)L_61)) = ((RuntimeObject*)L_63);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_61), (void*)((RuntimeObject*)L_63));
 	}
@@ -11595,7 +11595,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PersistentCall_get_targetAssemblyTy
 		L_5 = il2cpp_codegen_object_get_type(L_4);
 		NullCheck(L_5);
 		String_t* L_6;
-		L_6 = VirtualFuncInvoker0< String_t* >::Invoke(25, L_5);
+		L_6 = VirtualFuncInvoker0< String_t* >::Invoke(26, L_5);
 		String_t* L_7;
 		L_7 = UnityEventTools_TidyAssemblyTypeName_m744218193DC58EB2F113300DDE351170683797F7(L_6, NULL);
 		__this->___m_TargetAssemblyTypeName = L_7;
@@ -11974,7 +11974,7 @@ IL_0033:
 		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(0), (Type_t*)L_15);
 		NullCheck(L_12);
 		Type_t* L_16;
-		L_16 = VirtualFuncInvoker1< Type_t*, TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* >::Invoke(120, L_12, L_14);
+		L_16 = VirtualFuncInvoker1< Type_t*, TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* >::Invoke(125, L_12, L_14);
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_17 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)3);
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_18 = L_17;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_19 = { reinterpret_cast<intptr_t> (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_0_0_0_var) };
@@ -12022,7 +12022,7 @@ IL_0033:
 		L_33 = il2cpp_codegen_object_get_type(L_32);
 		NullCheck(L_31);
 		bool L_34;
-		L_34 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(22, L_31, L_33);
+		L_34 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(23, L_31, L_33);
 		if (L_34)
 		{
 			G_B7_0 = G_B5_0;
@@ -12905,7 +12905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityEventBase_ToString_mE86F29D699
 		L_1 = il2cpp_codegen_object_get_type(__this);
 		NullCheck(L_1);
 		String_t* L_2;
-		L_2 = VirtualFuncInvoker0< String_t* >::Invoke(26, L_1);
+		L_2 = VirtualFuncInvoker0< String_t* >::Invoke(27, L_1);
 		String_t* L_3;
 		L_3 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_0, _stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745, L_2, NULL);
 		return L_3;
@@ -12946,7 +12946,7 @@ IL_0002:
 		MethodInfo_t* L_6 = V_0;
 		NullCheck(L_6);
 		ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* L_7;
-		L_7 = VirtualFuncInvoker0< ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* >::Invoke(16, L_6);
+		L_7 = VirtualFuncInvoker0< ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* >::Invoke(17, L_6);
 		V_1 = (bool)1;
 		V_2 = 0;
 		V_3 = L_7;
@@ -12970,7 +12970,7 @@ IL_0028:
 		ParameterInfo_tBC2D68304851A59EFB2EAE6B168714CD45445F2F* L_16 = V_5;
 		NullCheck(L_16);
 		Type_t* L_17;
-		L_17 = VirtualFuncInvoker0< Type_t* >::Invoke(10, L_16);
+		L_17 = VirtualFuncInvoker0< Type_t* >::Invoke(11, L_16);
 		V_6 = L_17;
 		NullCheck(L_15);
 		bool L_18;
@@ -13023,7 +13023,7 @@ IL_0062:
 		Type_t* L_29 = ___0_objectType;
 		NullCheck(L_29);
 		Type_t* L_30;
-		L_30 = VirtualFuncInvoker0< Type_t* >::Invoke(110, L_29);
+		L_30 = VirtualFuncInvoker0< Type_t* >::Invoke(115, L_29);
 		___0_objectType = L_30;
 	}
 
@@ -16079,7 +16079,7 @@ IL_0026:
 		ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 L_14 = ___1_chars;
 		NullCheck(L_13);
 		int32_t L_15;
-		L_15 = VirtualFuncInvoker1< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 >::Invoke(37, L_13, L_14);
+		L_15 = VirtualFuncInvoker1< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 >::Invoke(38, L_13, L_14);
 		V_1 = L_15;
 		int32_t L_16 = V_1;
 		V_2 = ((int32_t)(((int32_t)il2cpp_codegen_subtract(4, ((int32_t)(L_16&3))))&3));
@@ -16124,7 +16124,7 @@ IL_0026:
 		Span_1__ctor_mE18EBB601FBFA01BA29FE353364700952A9091FE_inline((&L_35), (void*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_33, 4)), L_34, NULL);
 		NullCheck(L_31);
 		int32_t L_36;
-		L_36 = VirtualFuncInvoker2< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 >::Invoke(38, L_31, L_32, L_35);
+		L_36 = VirtualFuncInvoker2< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 >::Invoke(39, L_31, L_32, L_35);
 	}
 
 IL_0079:
@@ -16210,7 +16210,7 @@ IL_00a7:
 		Span_1__ctor_mE18EBB601FBFA01BA29FE353364700952A9091FE_inline((&L_65), (void*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_63, 4)), L_64, NULL);
 		NullCheck(L_61);
 		int32_t L_66;
-		L_66 = VirtualFuncInvoker2< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 >::Invoke(38, L_61, L_62, L_65);
+		L_66 = VirtualFuncInvoker2< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 >::Invoke(39, L_61, L_62, L_65);
 	}
 
 IL_00da:
@@ -16264,7 +16264,7 @@ IL_00ef:
 		L_78 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
 		NullCheck(L_78);
 		Encoder_tAF9067231A76315584BDF4CD27990E2F485A78FA* L_79;
-		L_79 = VirtualFuncInvoker0< Encoder_tAF9067231A76315584BDF4CD27990E2F485A78FA* >::Invoke(30, L_78);
+		L_79 = VirtualFuncInvoker0< Encoder_tAF9067231A76315584BDF4CD27990E2F485A78FA* >::Invoke(31, L_78);
 		Encoder_tAF9067231A76315584BDF4CD27990E2F485A78FA* L_80 = L_79;
 		CHECKED_LOCAL_INIT(SerializationBackendManagedCommands_t34A2336C91ADF30EAE847D68400DE88AEB27BCEF_StaticInit,(SerializationBackendManagedCommands_t34A2336C91ADF30EAE847D68400DE88AEB27BCEF_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		((SerializationBackendManagedCommands_t34A2336C91ADF30EAE847D68400DE88AEB27BCEF_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(SerializationBackendManagedCommands_t34A2336C91ADF30EAE847D68400DE88AEB27BCEF_il2cpp_TypeInfo_var))->___s_Utf8Encoder = L_80;
@@ -16297,7 +16297,7 @@ IL_0124:
 		memset((&L_89), 0, sizeof(L_89));
 		Span_1__ctor_mE18EBB601FBFA01BA29FE353364700952A9091FE_inline((&L_89), (void*)L_86, L_88, NULL);
 		NullCheck(L_83);
-		VirtualActionInvoker6< ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305, bool, int32_t*, int32_t*, bool* >::Invoke(10, L_83, L_84, L_89, (bool)0, (&V_9), (&V_10), (&V_11));
+		VirtualActionInvoker6< ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305, bool, int32_t*, int32_t*, bool* >::Invoke(11, L_83, L_84, L_89, (bool)0, (&V_9), (&V_10), (&V_11));
 		int32_t L_90 = V_10;
 		if ((((int32_t)L_90) <= ((int32_t)0)))
 		{
@@ -16345,7 +16345,7 @@ IL_0163:
 		memset((&L_104), 0, sizeof(L_104));
 		Span_1__ctor_mE18EBB601FBFA01BA29FE353364700952A9091FE_inline((&L_104), (void*)L_101, L_103, NULL);
 		NullCheck(L_98);
-		VirtualActionInvoker6< ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305, bool, int32_t*, int32_t*, bool* >::Invoke(10, L_98, L_99, L_104, (bool)1, (&V_12), (&V_8), (&V_11));
+		VirtualActionInvoker6< ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305, bool, int32_t*, int32_t*, bool* >::Invoke(11, L_98, L_99, L_104, (bool)1, (&V_12), (&V_8), (&V_11));
 		int32_t L_105 = V_8;
 		if ((((int32_t)L_105) <= ((int32_t)0)))
 		{
@@ -17039,7 +17039,7 @@ CATCH_0015:
 			L_9 = il2cpp_codegen_object_get_type((RuntimeObject*)L_8);
 			NullCheck(L_9);
 			Type_t* L_10;
-			L_10 = VirtualFuncInvoker0< Type_t* >::Invoke(46, L_9);
+			L_10 = VirtualFuncInvoker0< Type_t* >::Invoke(47, L_9);
 			CHECKED_LOCAL_INIT(SerializationBackendManagedCommands_t34A2336C91ADF30EAE847D68400DE88AEB27BCEF_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SerializationBackendManagedCommands_t34A2336C91ADF30EAE847D68400DE88AEB27BCEF_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 			RuntimeObject* L_11;
 			L_11 = SerializationBackendManagedCommands_CreateArrayElementInstance_m55B4B22BD24374102B972E9F4A010904F2AB65D2(L_10, NULL);
@@ -27846,7 +27846,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* U3CU3Ec_U3CGetCachedListTypeU3Eb__21_
 		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(0), (Type_t*)L_4);
 		NullCheck(L_1);
 		Type_t* L_5;
-		L_5 = VirtualFuncInvoker1< Type_t*, TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* >::Invoke(120, L_1, L_3);
+		L_5 = VirtualFuncInvoker1< Type_t*, TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* >::Invoke(125, L_1, L_3);
 		return L_5;
 	}
 }
@@ -28840,7 +28840,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PlayerLoopSystem_ToString_m259B8533
 		Type_t* L_0 = __this->___type;
 		NullCheck(L_0);
 		String_t* L_1;
-		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_0);
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_0);
 		return L_1;
 	}
 }
@@ -32651,7 +32651,7 @@ IL_0026:
 		ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 L_14 = ___1_chars;
 		NullCheck(L_13);
 		int32_t L_15;
-		L_15 = VirtualFuncInvoker1< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 >::Invoke(37, L_13, L_14);
+		L_15 = VirtualFuncInvoker1< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 >::Invoke(38, L_13, L_14);
 		V_1 = L_15;
 		int32_t L_16 = V_1;
 		V_2 = ((int32_t)(((int32_t)il2cpp_codegen_subtract(4, ((int32_t)(L_16&3))))&3));
@@ -32696,7 +32696,7 @@ IL_0026:
 		Span_1__ctor_mE18EBB601FBFA01BA29FE353364700952A9091FE_inline((&L_35), (void*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_33, 4)), L_34, NULL);
 		NullCheck(L_31);
 		int32_t L_36;
-		L_36 = VirtualFuncInvoker2< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 >::Invoke(38, L_31, L_32, L_35);
+		L_36 = VirtualFuncInvoker2< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 >::Invoke(39, L_31, L_32, L_35);
 	}
 
 IL_0079:
@@ -32782,7 +32782,7 @@ IL_00a7:
 		Span_1__ctor_mE18EBB601FBFA01BA29FE353364700952A9091FE_inline((&L_65), (void*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_63, 4)), L_64, NULL);
 		NullCheck(L_61);
 		int32_t L_66;
-		L_66 = VirtualFuncInvoker2< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 >::Invoke(38, L_61, L_62, L_65);
+		L_66 = VirtualFuncInvoker2< int32_t, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 >::Invoke(39, L_61, L_62, L_65);
 	}
 
 IL_00da:
@@ -32836,7 +32836,7 @@ IL_00ef:
 		L_78 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
 		NullCheck(L_78);
 		Encoder_tAF9067231A76315584BDF4CD27990E2F485A78FA* L_79;
-		L_79 = VirtualFuncInvoker0< Encoder_tAF9067231A76315584BDF4CD27990E2F485A78FA* >::Invoke(30, L_78);
+		L_79 = VirtualFuncInvoker0< Encoder_tAF9067231A76315584BDF4CD27990E2F485A78FA* >::Invoke(31, L_78);
 		Encoder_tAF9067231A76315584BDF4CD27990E2F485A78FA* L_80 = L_79;
 		CHECKED_LOCAL_INIT(SerializationBackendManagedCommands_t34A2336C91ADF30EAE847D68400DE88AEB27BCEF_StaticInit,(SerializationBackendManagedCommands_t34A2336C91ADF30EAE847D68400DE88AEB27BCEF_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		((SerializationBackendManagedCommands_t34A2336C91ADF30EAE847D68400DE88AEB27BCEF_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(SerializationBackendManagedCommands_t34A2336C91ADF30EAE847D68400DE88AEB27BCEF_il2cpp_TypeInfo_var))->___s_Utf8Encoder = L_80;
@@ -32869,7 +32869,7 @@ IL_0124:
 		memset((&L_89), 0, sizeof(L_89));
 		Span_1__ctor_mE18EBB601FBFA01BA29FE353364700952A9091FE_inline((&L_89), (void*)L_86, L_88, NULL);
 		NullCheck(L_83);
-		VirtualActionInvoker6< ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305, bool, int32_t*, int32_t*, bool* >::Invoke(10, L_83, L_84, L_89, (bool)0, (&V_9), (&V_10), (&V_11));
+		VirtualActionInvoker6< ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305, bool, int32_t*, int32_t*, bool* >::Invoke(11, L_83, L_84, L_89, (bool)0, (&V_9), (&V_10), (&V_11));
 		int32_t L_90 = V_10;
 		if ((((int32_t)L_90) <= ((int32_t)0)))
 		{
@@ -32917,7 +32917,7 @@ IL_0163:
 		memset((&L_104), 0, sizeof(L_104));
 		Span_1__ctor_mE18EBB601FBFA01BA29FE353364700952A9091FE_inline((&L_104), (void*)L_101, L_103, NULL);
 		NullCheck(L_98);
-		VirtualActionInvoker6< ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305, bool, int32_t*, int32_t*, bool* >::Invoke(10, L_98, L_99, L_104, (bool)1, (&V_12), (&V_8), (&V_11));
+		VirtualActionInvoker6< ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305, bool, int32_t*, int32_t*, bool* >::Invoke(11, L_98, L_99, L_104, (bool)1, (&V_12), (&V_8), (&V_11));
 		int32_t L_105 = V_8;
 		if ((((int32_t)L_105) <= ((int32_t)0)))
 		{

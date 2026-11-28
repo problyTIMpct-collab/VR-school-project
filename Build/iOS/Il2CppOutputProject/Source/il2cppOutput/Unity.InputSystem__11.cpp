@@ -4115,7 +4115,7 @@ CATCH_002a_1:
 					L_11 = Exception_GetType_mAD1230385BDC06119C339187CC37F22B6A79CF09(L_10, NULL);
 					NullCheck(L_11);
 					String_t* L_12;
-					L_12 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_11);
+					L_12 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_11);
 					String_t* L_13 = ___2_callbackName;
 					RuntimeObject* L_14 = ___3_context;
 					String_t* L_15;
@@ -4133,7 +4133,7 @@ IL_0052_1:
 					L_17 = Exception_GetType_mAD1230385BDC06119C339187CC37F22B6A79CF09(L_16, NULL);
 					NullCheck(L_17);
 					String_t* L_18;
-					L_18 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_17);
+					L_18 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_17);
 					String_t* L_19 = ___2_callbackName;
 					String_t* L_20;
 					L_20 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(L_18, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral29E9D8EEDD40E3ADE1579882DA345730D66B63B5)), L_19, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral77A73EBDA78185D665A8799738A9D6885E237CAD)), NULL);
@@ -12603,7 +12603,7 @@ IL_000e:
 		L_5 = NamedValue_get_name_m45E9C3490890CE9E140EFCF1A33781E0939A884F_inline(__this, NULL);
 		NullCheck(L_4);
 		FieldInfo_t* L_6;
-		L_6 = VirtualFuncInvoker2< FieldInfo_t*, String_t*, int32_t >::Invoke(84, L_4, L_5, ((int32_t)53));
+		L_6 = VirtualFuncInvoker2< FieldInfo_t*, String_t*, int32_t >::Invoke(89, L_4, L_5, ((int32_t)53));
 		V_1 = L_6;
 		FieldInfo_t* L_7 = V_1;
 		bool L_8;
@@ -12630,7 +12630,7 @@ IL_000e:
 		Type_t* L_15 = V_0;
 		NullCheck(L_15);
 		String_t* L_16;
-		L_16 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_15);
+		L_16 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_15);
 		NullCheck(L_14);
 		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)L_16);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_17 = L_14;
@@ -12648,7 +12648,7 @@ IL_006d:
 		FieldInfo_t* L_20 = V_1;
 		NullCheck(L_20);
 		Type_t* L_21;
-		L_21 = VirtualFuncInvoker0< Type_t* >::Invoke(17, L_20);
+		L_21 = VirtualFuncInvoker0< Type_t* >::Invoke(18, L_20);
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_22;
 		L_22 = Type_GetTypeCode_m2CE476933AF4B381D7A52F4343B70E9878FDF466(L_21, NULL);
@@ -13116,7 +13116,7 @@ IL_001f:
 		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_6 = V_0;
 		NullCheck(L_5);
 		bool L_7;
-		L_7 = VirtualFuncInvoker1< bool, RuntimeObject* >::Invoke(113, L_5, L_6);
+		L_7 = VirtualFuncInvoker1< bool, RuntimeObject* >::Invoke(118, L_5, L_6);
 		if (L_7)
 		{
 			goto IL_002e;
@@ -16185,7 +16185,7 @@ IL_0139:
 		L_56 = il2cpp_codegen_object_get_type(L_55);
 		NullCheck(L_56);
 		Type_t* L_57;
-		L_57 = VirtualFuncInvoker0< Type_t* >::Invoke(115, L_56);
+		L_57 = VirtualFuncInvoker0< Type_t* >::Invoke(120, L_56);
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_58;
 		L_58 = Type_GetTypeCode_m2CE476933AF4B381D7A52F4343B70E9878FDF466(L_57, NULL);
@@ -19870,7 +19870,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeHelpers_GetValueType_m95FEE9C23AE
 		FieldInfo_t* L_3 = V_0;
 		NullCheck(L_3);
 		Type_t* L_4;
-		L_4 = VirtualFuncInvoker0< Type_t* >::Invoke(17, L_3);
+		L_4 = VirtualFuncInvoker0< Type_t* >::Invoke(18, L_3);
 		return L_4;
 	}
 
@@ -19890,7 +19890,7 @@ IL_0017:
 		PropertyInfo_t* L_8 = V_1;
 		NullCheck(L_8);
 		Type_t* L_9;
-		L_9 = VirtualFuncInvoker0< Type_t* >::Invoke(16, L_8);
+		L_9 = VirtualFuncInvoker0< Type_t* >::Invoke(17, L_8);
 		return L_9;
 	}
 
@@ -19910,7 +19910,7 @@ IL_002e:
 		MethodInfo_t* L_13 = V_2;
 		NullCheck(L_13);
 		Type_t* L_14;
-		L_14 = VirtualFuncInvoker0< Type_t* >::Invoke(39, L_13);
+		L_14 = VirtualFuncInvoker0< Type_t* >::Invoke(41, L_13);
 		return L_14;
 	}
 
@@ -20150,7 +20150,7 @@ IL_0113:
 		Type_t* L_46 = ___0_type;
 		NullCheck(L_46);
 		String_t* L_47;
-		L_47 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_46);
+		L_47 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_46);
 		return L_47;
 	}
 }
@@ -20226,7 +20226,7 @@ IL_0042:
 		Type_t* L_10 = ___0_type;
 		NullCheck(L_10);
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_11;
-		L_11 = VirtualFuncInvoker0< TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* >::Invoke(112, L_10);
+		L_11 = VirtualFuncInvoker0< TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* >::Invoke(117, L_10);
 		V_0 = (bool)0;
 		V_1 = L_11;
 		V_2 = 0;
@@ -20244,7 +20244,7 @@ IL_004f:
 		Type_t* L_16 = V_3;
 		NullCheck(L_16);
 		bool L_17;
-		L_17 = VirtualFuncInvoker0< bool >::Invoke(37, L_16);
+		L_17 = VirtualFuncInvoker0< bool >::Invoke(38, L_16);
 		if (!L_17)
 		{
 			goto IL_0070;
@@ -20254,7 +20254,7 @@ IL_004f:
 		Type_t* L_18 = V_3;
 		NullCheck(L_18);
 		Type_t* L_19;
-		L_19 = VirtualFuncInvoker0< Type_t* >::Invoke(48, L_18);
+		L_19 = VirtualFuncInvoker0< Type_t* >::Invoke(49, L_18);
 		Type_t* L_20 = ___1_genericTypeDefinition;
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_21;
@@ -20323,7 +20323,7 @@ IL_0091:
 		Type_t* L_35 = ___0_type;
 		NullCheck(L_35);
 		Type_t* L_36;
-		L_36 = VirtualFuncInvoker0< Type_t* >::Invoke(110, L_35);
+		L_36 = VirtualFuncInvoker0< Type_t* >::Invoke(115, L_35);
 		___0_type = L_36;
 		Type_t* L_37 = ___0_type;
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20358,7 +20358,7 @@ IL_00b9:
 		Type_t* L_43 = ___0_type;
 		NullCheck(L_43);
 		Type_t* L_44;
-		L_44 = VirtualFuncInvoker0< Type_t* >::Invoke(110, L_43);
+		L_44 = VirtualFuncInvoker0< Type_t* >::Invoke(115, L_43);
 		___0_type = L_44;
 		Type_t* L_45 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_46 = { reinterpret_cast<intptr_t> (RuntimeObject_0_0_0_var) };
@@ -20381,7 +20381,7 @@ IL_00d5:
 		Type_t* L_49 = ___0_type;
 		NullCheck(L_49);
 		bool L_50;
-		L_50 = VirtualFuncInvoker0< bool >::Invoke(37, L_49);
+		L_50 = VirtualFuncInvoker0< bool >::Invoke(38, L_49);
 		if (!L_50)
 		{
 			goto IL_00b9;
@@ -20391,7 +20391,7 @@ IL_00d5:
 		Type_t* L_51 = ___0_type;
 		NullCheck(L_51);
 		Type_t* L_52;
-		L_52 = VirtualFuncInvoker0< Type_t* >::Invoke(48, L_51);
+		L_52 = VirtualFuncInvoker0< Type_t* >::Invoke(49, L_51);
 		Type_t* L_53 = ___1_genericTypeDefinition;
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_54;
@@ -20407,7 +20407,7 @@ IL_00eb:
 		Type_t* L_55 = ___0_type;
 		NullCheck(L_55);
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_56;
-		L_56 = VirtualFuncInvoker0< TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* >::Invoke(49, L_55);
+		L_56 = VirtualFuncInvoker0< TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* >::Invoke(50, L_55);
 		int32_t L_57 = ___2_argumentIndex;
 		NullCheck(L_56);
 		int32_t L_58 = L_57;
@@ -21769,7 +21769,7 @@ IL_0017_1:
 				Type_t* L_16 = V_0;
 				NullCheck(L_15);
 				bool L_17;
-				L_17 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(22, L_15, L_16);
+				L_17 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(23, L_15, L_16);
 				if (!L_17)
 				{
 					goto IL_004b_1;
@@ -21789,7 +21789,7 @@ IL_004b_1:
 				Type_t* L_20 = V_3;
 				NullCheck(L_19);
 				bool L_21;
-				L_21 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(22, L_19, L_20);
+				L_21 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(23, L_19, L_20);
 				if (L_21)
 				{
 					goto IL_005f_1;

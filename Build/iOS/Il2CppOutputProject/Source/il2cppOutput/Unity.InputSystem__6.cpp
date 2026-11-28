@@ -9444,7 +9444,7 @@ CATCH_00d1:
 			L_46 = Exception_GetType_mAD1230385BDC06119C339187CC37F22B6A79CF09(L_45, NULL);
 			NullCheck(L_46);
 			String_t* L_47;
-			L_47 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_46);
+			L_47 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_46);
 			NullCheck(L_44);
 			(L_44)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)L_47);
 			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_48 = L_44;
@@ -9482,7 +9482,7 @@ IL_0108:
 			L_53 = il2cpp_codegen_object_get_type(G_B15_0);
 			NullCheck(L_53);
 			String_t* L_54;
-			L_54 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_53);
+			L_54 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_53);
 			G_B16_0 = L_54;
 			G_B16_1 = G_B15_1;
 			G_B16_2 = G_B15_2;
