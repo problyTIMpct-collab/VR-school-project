@@ -1,0 +1,44 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+Recordings/
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+*.tmp
+*.bak
+*.swp
+*.orig
+*.DS_Store
+Thumbs.db
+
+# Unity package build cache/template staging
+.unity-template-seed/
+
+# Xcode generated state; keep exported Build/iOS project trackable for Actions
+Build/Windows/
+Build/Android/
+Build/iOS/DerivedData/
+Build/iOS/Logs/
+Build/iOS/*.xcarchive/
+Build/iOS/*.ipa
