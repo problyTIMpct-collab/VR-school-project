@@ -794,6 +794,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Application_OpenURL_Injected();
 		Register_UnityEngine_Application_OpenURL_Injected();
 
+		//System.Void UnityEngine.Application::SetLogCallbackDefined(System.Boolean)
+		void Register_UnityEngine_Application_SetLogCallbackDefined();
+		Register_UnityEngine_Application_SetLogCallbackDefined();
+
 		//System.Void UnityEngine.Application::SetStackTraceLogType(UnityEngine.LogType,UnityEngine.StackTraceLogType)
 		void Register_UnityEngine_Application_SetStackTraceLogType();
 		Register_UnityEngine_Application_SetStackTraceLogType();
@@ -2442,6 +2446,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_GUIClip_SetMatrix_Injected();
 		Register_UnityEngine_GUIClip_SetMatrix_Injected();
 
+		//System.Void UnityEngine.GUIClip::get_visibleRect_Injected(UnityEngine.Rect&)
+		void Register_UnityEngine_GUIClip_get_visibleRect_Injected();
+		Register_UnityEngine_GUIClip_get_visibleRect_Injected();
+
 	//End Registrations for type : UnityEngine.GUIClip
 
 	//Start Registrations for type : UnityEngine.GUID
@@ -2465,6 +2473,10 @@ void RegisterAllStrippedInternalCalls()
 	//End Registrations for type : UnityEngine.GUILayoutUtility
 
 	//Start Registrations for type : UnityEngine.GUIStyle
+
+		//System.Boolean UnityEngine.GUIStyle::IsTooltipActive_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_GUIStyle_IsTooltipActive_Injected();
+		Register_UnityEngine_GUIStyle_IsTooltipActive_Injected();
 
 		//System.Boolean UnityEngine.GUIStyle::get_richText_Injected(System.IntPtr)
 		void Register_UnityEngine_GUIStyle_get_richText_Injected();
@@ -2498,6 +2510,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_GUIStyle_GetStyleStatePtr_Injected();
 		Register_UnityEngine_GUIStyle_GetStyleStatePtr_Injected();
 
+		//System.IntPtr UnityEngine.GUIStyle::Internal_Copy_Injected(UnityEngine.GUIStyle,System.IntPtr)
+		void Register_UnityEngine_GUIStyle_Internal_Copy_Injected();
+		Register_UnityEngine_GUIStyle_Internal_Copy_Injected();
+
 		//System.IntPtr UnityEngine.GUIStyle::Internal_Create(UnityEngine.GUIStyle)
 		void Register_UnityEngine_GUIStyle_Internal_Create();
 		Register_UnityEngine_GUIStyle_Internal_Create();
@@ -2522,6 +2538,14 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_GUIStyle_Internal_DestroyTextGenerator();
 		Register_UnityEngine_GUIStyle_Internal_DestroyTextGenerator();
 
+		//System.Void UnityEngine.GUIStyle::Internal_Draw2_Injected(System.IntPtr,UnityEngine.Rect&,UnityEngine.GUIContent,System.Int32,System.Boolean)
+		void Register_UnityEngine_GUIStyle_Internal_Draw2_Injected();
+		Register_UnityEngine_GUIStyle_Internal_Draw2_Injected();
+
+		//System.Void UnityEngine.GUIStyle::Internal_Draw_Injected(System.IntPtr,UnityEngine.Rect&,UnityEngine.GUIContent,System.Boolean,System.Boolean,System.Boolean,System.Boolean)
+		void Register_UnityEngine_GUIStyle_Internal_Draw_Injected();
+		Register_UnityEngine_GUIStyle_Internal_Draw_Injected();
+
 		//System.Void UnityEngine.GUIStyle::Internal_GetTextRectOffset_Injected(System.IntPtr,UnityEngine.Rect&,UnityEngine.GUIContent,UnityEngine.Vector2&,UnityEngine.Vector2&)
 		void Register_UnityEngine_GUIStyle_Internal_GetTextRectOffset_Injected();
 		Register_UnityEngine_GUIStyle_Internal_GetTextRectOffset_Injected();
@@ -2529,6 +2553,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.GUIStyle::SetDefaultFont_Injected(System.IntPtr)
 		void Register_UnityEngine_GUIStyle_SetDefaultFont_Injected();
 		Register_UnityEngine_GUIStyle_SetDefaultFont_Injected();
+
+		//System.Void UnityEngine.GUIStyle::SetMouseTooltip_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Rect&)
+		void Register_UnityEngine_GUIStyle_SetMouseTooltip_Injected();
+		Register_UnityEngine_GUIStyle_SetMouseTooltip_Injected();
 
 		//System.Void UnityEngine.GUIStyle::get_Internal_clipOffset_Injected(System.IntPtr,UnityEngine.Vector2&)
 		void Register_UnityEngine_GUIStyle_get_Internal_clipOffset_Injected();
@@ -2538,13 +2566,29 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_GUIStyle_get_rawName_Injected();
 		Register_UnityEngine_GUIStyle_get_rawName_Injected();
 
+		//System.Void UnityEngine.GUIStyle::set_alignment_Injected(System.IntPtr,UnityEngine.TextAnchor)
+		void Register_UnityEngine_GUIStyle_set_alignment_Injected();
+		Register_UnityEngine_GUIStyle_set_alignment_Injected();
+
+		//System.Void UnityEngine.GUIStyle::set_fontSize_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_GUIStyle_set_fontSize_Injected();
+		Register_UnityEngine_GUIStyle_set_fontSize_Injected();
+
 		//System.Void UnityEngine.GUIStyle::set_rawName_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_GUIStyle_set_rawName_Injected();
 		Register_UnityEngine_GUIStyle_set_rawName_Injected();
 
+		//System.Void UnityEngine.GUIStyle::set_richText_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_GUIStyle_set_richText_Injected();
+		Register_UnityEngine_GUIStyle_set_richText_Injected();
+
 		//System.Void UnityEngine.GUIStyle::set_stretchHeight_Injected(System.IntPtr,System.Boolean)
 		void Register_UnityEngine_GUIStyle_set_stretchHeight_Injected();
 		Register_UnityEngine_GUIStyle_set_stretchHeight_Injected();
+
+		//System.Void UnityEngine.GUIStyle::set_wordWrap_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_GUIStyle_set_wordWrap_Injected();
+		Register_UnityEngine_GUIStyle_set_wordWrap_Injected();
 
 		//UnityEngine.FontStyle UnityEngine.GUIStyle::get_fontStyle_Injected(System.IntPtr)
 		void Register_UnityEngine_GUIStyle_get_fontStyle_Injected();
@@ -2574,6 +2618,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_GUIStyleState_Cleanup_Injected();
 		Register_UnityEngine_GUIStyleState_Cleanup_Injected();
 
+		//System.Void UnityEngine.GUIStyleState::set_background_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_GUIStyleState_set_background_Injected();
+		Register_UnityEngine_GUIStyleState_set_background_Injected();
+
 		//System.Void UnityEngine.GUIStyleState::set_textColor_Injected(System.IntPtr,UnityEngine.Color&)
 		void Register_UnityEngine_GUIStyleState_set_textColor_Injected();
 		Register_UnityEngine_GUIStyleState_set_textColor_Injected();
@@ -2597,6 +2645,14 @@ void RegisterAllStrippedInternalCalls()
 		//System.Int32 UnityEngine.GUIUtility::CheckForTabEvent_Injected(System.IntPtr)
 		void Register_UnityEngine_GUIUtility_CheckForTabEvent_Injected();
 		Register_UnityEngine_GUIUtility_CheckForTabEvent_Injected();
+
+		//System.Int32 UnityEngine.GUIUtility::Internal_GetControlID_Injected(System.Int32,UnityEngine.FocusType,UnityEngine.Rect&)
+		void Register_UnityEngine_GUIUtility_Internal_GetControlID_Injected();
+		Register_UnityEngine_GUIUtility_Internal_GetControlID_Injected();
+
+		//System.Int32 UnityEngine.GUIUtility::Internal_GetHotControl()
+		void Register_UnityEngine_GUIUtility_Internal_GetHotControl();
+		Register_UnityEngine_GUIUtility_Internal_GetHotControl();
 
 		//System.Int32 UnityEngine.GUIUtility::Internal_GetKeyboardControl()
 		void Register_UnityEngine_GUIUtility_Internal_GetKeyboardControl();
@@ -2725,6 +2781,10 @@ void RegisterAllStrippedInternalCalls()
 	//End Registrations for type : UnityEngine.HDROutputSettings
 
 	//Start Registrations for type : UnityEngine.Input
+
+		//System.Boolean UnityEngine.Input::GetKeyDownInt(UnityEngine.KeyCode)
+		void Register_UnityEngine_Input_GetKeyDownInt();
+		Register_UnityEngine_Input_GetKeyDownInt();
 
 		//System.Boolean UnityEngine.Input::GetKeyInt(UnityEngine.KeyCode)
 		void Register_UnityEngine_Input_GetKeyInt();
@@ -3701,6 +3761,10 @@ void RegisterAllStrippedInternalCalls()
 		//UnityEngine.Object[] UnityEngine.Object::FindObjectsByType(System.Type,UnityEngine.FindObjectsInactive,UnityEngine.FindObjectsSortMode)
 		void Register_UnityEngine_Object_FindObjectsByType();
 		Register_UnityEngine_Object_FindObjectsByType();
+
+		//UnityEngine.Object[] UnityEngine.Object::FindObjectsOfType(System.Type,System.Boolean)
+		void Register_UnityEngine_Object_FindObjectsOfType();
+		Register_UnityEngine_Object_FindObjectsOfType();
 
 	//End Registrations for type : UnityEngine.Object
 
@@ -5690,7 +5754,19 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_SceneManagement_Scene_GetGUIDInternal_Injected();
 		Register_UnityEngine_SceneManagement_Scene_GetGUIDInternal_Injected();
 
+		//System.Void UnityEngine.SceneManagement.Scene::GetNameInternal_Injected(UnityEngine.SceneManagement.SceneHandle&,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SceneManagement_Scene_GetNameInternal_Injected();
+		Register_UnityEngine_SceneManagement_Scene_GetNameInternal_Injected();
+
 	//End Registrations for type : UnityEngine.SceneManagement.Scene
+
+	//Start Registrations for type : UnityEngine.SceneManagement.SceneManager
+
+		//System.Void UnityEngine.SceneManagement.SceneManager::GetActiveScene_Injected(UnityEngine.SceneManagement.Scene&)
+		void Register_UnityEngine_SceneManagement_SceneManager_GetActiveScene_Injected();
+		Register_UnityEngine_SceneManagement_SceneManager_GetActiveScene_Injected();
+
+	//End Registrations for type : UnityEngine.SceneManagement.SceneManager
 
 	//Start Registrations for type : UnityEngine.Screen
 
