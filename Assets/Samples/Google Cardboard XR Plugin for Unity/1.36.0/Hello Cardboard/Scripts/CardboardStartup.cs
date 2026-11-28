@@ -47,6 +47,12 @@ public class CardboardStartup : MonoBehaviour
     /// </summary>
     public void Update()
     {
+#if UNITY_EDITOR
+        // The Cardboard XR loader is not initialized in the Editor. The Cardboard
+        // input and screen-parameter APIs below are only valid on a running device.
+        return;
+#endif
+
         if (Api.IsGearButtonPressed)
         {
             Api.ScanDeviceParams();
