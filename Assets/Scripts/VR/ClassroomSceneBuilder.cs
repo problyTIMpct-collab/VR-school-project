@@ -47,6 +47,10 @@ public class ClassroomSceneBuilder : MonoBehaviour
     private Transform presenterTarget;
     private Transform environmentRoot;
 
+    public bool BuildCompleted { get; private set; }
+    public string BuildStatus { get; private set; } = "Waiting for Start()";
+    public string SelectedShaderName => baseShader != null ? baseShader.name : "NONE";
+
     void Start()
     {
         // This component may live on Main Camera. Never parent the room to that camera:
@@ -58,9 +62,12 @@ public class ClassroomSceneBuilder : MonoBehaviour
         baseShader = FindDefaultLitShader();
         if (baseShader == null)
         {
+            BuildStatus = "FAILED: no usable shader";
             Debug.LogError("[ClassroomSceneBuilder] No usable shader found, cannot build the classroom.");
             return;
         }
+
+        BuildStatus = "Building classroom with " + baseShader.name;
 
         CreateMaterials();
         BuildRoom();
@@ -71,6 +78,9 @@ public class ClassroomSceneBuilder : MonoBehaviour
         BuildLighting();
         if (placeViewer) SetupViewer();
         if (showHintText) CreateHint();
+        BuildCompleted = true;
+        BuildStatus = "READY: classroom geometry created";
+        Debug.Log("[ClassroomSceneBuilder] " + BuildStatus + " using " + baseShader.name);
     }
 
     void Update()
