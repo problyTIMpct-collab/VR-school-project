@@ -271,6 +271,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8e19e8293341204281ffb8102be1203, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  litTemplate: {fileID: 2100000, guid: 7f635946bef34d75bd6a70b6db927df1, type: 2}
   roomWidth: 10
   roomDepth: 14
   roomHeight: 3.6

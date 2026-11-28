@@ -35,6 +35,10 @@ public class ClassroomSceneBuilder : MonoBehaviour
     [Header("Optional")]
     public bool showHintText = false;
 
+    [Header("Rendering")]
+    [Tooltip("Assign a URP/Lit material asset so its shader is included in player builds.")]
+    public Material litTemplate;
+
     private Shader baseShader;
     private Material wallMat, floorMat, ceilingMat, woodMat, darkMat, boardMat, glassMat, frameMat, whiteMat, greenMat, blueMat, redMat, panelMat;
     private readonly List<Transform> audienceBodies = new List<Transform>();
@@ -94,13 +98,24 @@ public class ClassroomSceneBuilder : MonoBehaviour
     // ------------------------------------------------------------------ materials
 
     /// <summary>
-    /// Uses the shader of Unity's default primitive material. It always matches the active render
-    /// pipeline (Built-in or URP) and is guaranteed to be in the build, unlike Shader.Find(), which
-    /// returns null in a player build when the shader was not referenced by any asset.
+    /// Prefer a serialized material so Unity retains its shader in player builds. Runtime-created
+    /// primitive materials alone do not guarantee that URP/Lit survives shader stripping.
     /// </summary>
     Shader FindDefaultLitShader()
     {
-        Shader found = null;
+        if (litTemplate != null && litTemplate.shader != null)
+        {
+            Debug.Log("[ClassroomSceneBuilder] Using template shader: " + litTemplate.shader.name);
+            return litTemplate.shader;
+        }
+
+        Debug.LogWarning("[ClassroomSceneBuilder] Lit Template is not assigned; trying included shaders.");
+        Shader found = Shader.Find("Universal Render Pipeline/Lit");
+        if (found == null) found = Shader.Find("Universal Render Pipeline/Simple Lit");
+        if (found == null) found = Shader.Find("Sprites/Default");
+        if (found != null) return found;
+
+        found = null;
         GameObject probe = GameObject.CreatePrimitive(PrimitiveType.Cube);
         probe.SetActive(false);
         Renderer probeRenderer = probe.GetComponent<Renderer>();
@@ -119,7 +134,7 @@ public class ClassroomSceneBuilder : MonoBehaviour
         woodMat = MakeMat("Desk wood", new Color(0.55f, 0.34f, 0.18f));
         darkMat = MakeMat("Furniture dark", new Color(0.12f, 0.14f, 0.16f));
         boardMat = MakeMat("Green board", new Color(0.035f, 0.22f, 0.16f));
-        glassMat = MakeMat("Window glass", new Color(0.25f, 0.65f, 0.82f, 0.35f));
+        glassMat = MakeMat("Window glass", new Color(0.55f, 0.78f, 0.88f));
         frameMat = MakeMat("Window frame", new Color(0.91f, 0.91f, 0.87f));
         whiteMat = MakeMat("White", Color.white);
         greenMat = MakeMat("Plant green", new Color(0.18f, 0.42f, 0.22f));

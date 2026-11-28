@@ -17,18 +17,28 @@
 //-----------------------------------------------------------------------
 
 using Google.XR.Cardboard;
+using System.Collections;
 using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.Controls;
+using UnityEngine.InputSystem.Utilities;
+using UnityEngine.XR.Management;
 
 /// <summary>
 /// Initializes Cardboard XR Plugin.
 /// </summary>
 public class CardboardStartup : MonoBehaviour
 {
+    private Camera mainCamera;
+    private const float DefaultFieldOfView = 60.0f;
+
     /// <summary>
     /// Start is called before the first frame update.
     /// </summary>
     public void Start()
     {
+        mainCamera = Camera.main;
+
         // Configures the app to not shut down the screen and sets the brightness to maximum.
         // Brightness control is expected to work only in iOS, see:
         // https://docs.unity3d.com/ScriptReference/Screen-brightness.html.
@@ -51,27 +61,76 @@ public class CardboardStartup : MonoBehaviour
         // The Cardboard XR loader is not initialized in the Editor. The Cardboard
         // input and screen-parameter APIs below are only valid on a running device.
 #else
-        if (Api.IsGearButtonPressed)
-        {
-            Api.ScanDeviceParams();
-        }
+        XRGeneralSettings generalSettings = XRGeneralSettings.Instance;
+        XRManagerSettings manager = generalSettings != null ? generalSettings.Manager : null;
+        bool isVrModeEnabled = manager != null && manager.isInitializationComplete;
 
-        if (Api.IsCloseButtonPressed)
+        if (isVrModeEnabled)
         {
-            Application.Quit();
-        }
+            if (Api.IsCloseButtonPressed)
+            {
+                StopXR(manager);
+                return;
+            }
 
-        if (Api.IsTriggerHeldPressed)
+            if (Api.IsGearButtonPressed)
+                Api.ScanDeviceParams();
+
+            if (Api.IsTriggerHeldPressed)
+                Api.Recenter();
+
+            if (Api.HasNewDeviceParams())
+                Api.ReloadDeviceParams();
+
+            Api.UpdateScreenParams();
+        }
+        else if (WasScreenTouched())
         {
-            Api.Recenter();
+            StartCoroutine(StartXR(manager));
         }
-
-        if (Api.HasNewDeviceParams())
-        {
-            Api.ReloadDeviceParams();
-        }
-
-        Api.UpdateScreenParams();
 #endif
+    }
+
+    private static TouchControl GetFirstTouchIfExists()
+    {
+        Touchscreen touchScreen = Touchscreen.current;
+        if (touchScreen == null) return null;
+        if (!touchScreen.enabled) InputSystem.EnableDevice(touchScreen);
+
+        ReadOnlyArray<TouchControl> touches = touchScreen.touches;
+        return touches.Count > 0 ? touches[0] : null;
+    }
+
+    private static bool WasScreenTouched()
+    {
+        TouchControl touch = GetFirstTouchIfExists();
+        return touch != null && touch.phase.ReadValue() == UnityEngine.InputSystem.TouchPhase.Began;
+    }
+
+    private IEnumerator StartXR(XRManagerSettings manager)
+    {
+        if (manager == null || manager.isInitializationComplete) yield break;
+
+        yield return manager.InitializeLoader();
+        if (manager.activeLoader == null)
+        {
+            Debug.LogError("[CardboardStartup] Could not restart Cardboard XR.");
+            yield break;
+        }
+
+        manager.StartSubsystems();
+        if (Api.HasNewDeviceParams()) Api.ReloadDeviceParams();
+    }
+
+    private void StopXR(XRManagerSettings manager)
+    {
+        manager.StopSubsystems();
+        manager.DeinitializeLoader();
+
+        if (mainCamera != null)
+        {
+            mainCamera.ResetAspect();
+            mainCamera.fieldOfView = DefaultFieldOfView;
+        }
     }
 }
