@@ -1,0 +1,110 @@
+name: Build unsigned iOS IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "Build/iOS/**"
+      - ".github/workflows/build-ipa.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-unsigned-ipa:
+    name: Compile Xcode project and package IPA
+    runs-on: macos-15
+    timeout-minutes: 45
+    env:
+      IOS_PROJECT_DIR: Build/iOS
+      IOS_SCHEME: Unity-iPhone
+
+    steps:
+      - name: Checkout exported Xcode project
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Install CocoaPods dependencies when present
+        shell: bash
+        run: |
+          set -euo pipefail
+          project_dir="$GITHUB_WORKSPACE/$IOS_PROJECT_DIR"
+          if [[ ! -d "$project_dir" ]]; then
+            echo "Missing $IOS_PROJECT_DIR. Export the iOS Xcode project from Unity and commit it first." >&2
+            exit 1
+          fi
+          if [[ -f "$project_dir/Podfile" ]]; then
+            if ! command -v pod >/dev/null 2>&1; then
+              brew install cocoapods
+            fi
+            (cd "$project_dir" && pod install)
+          else
+            echo "No Podfile found; skipping pod install."
+          fi
+
+      - name: Build unsigned iOS app
+        shell: bash
+        run: |
+          set -euo pipefail
+          project_dir="$GITHUB_WORKSPACE/$IOS_PROJECT_DIR"
+          derived_data="$RUNNER_TEMP/VRSchoolDerivedData"
+          workspace_path="$(find "$project_dir" -maxdepth 3 -type d -name '*.xcworkspace' ! -path '*/Pods/*' -print -quit)"
+          project_path="$(find "$project_dir" -maxdepth 3 -type d -name '*.xcodeproj' ! -path '*/Pods/*' -print -quit)"
+
+          if [[ -n "$workspace_path" ]]; then
+            xcodebuild -list -workspace "$workspace_path"
+            xcodebuild \
+              -workspace "$workspace_path" \
+              -scheme "$IOS_SCHEME" \
+              -configuration Release \
+              -sdk iphoneos \
+              -destination 'generic/platform=iOS' \
+              -derivedDataPath "$derived_data" \
+              CODE_SIGN_IDENTITY="" \
+              CODE_SIGNING_REQUIRED=NO \
+              CODE_SIGNING_ALLOWED=NO \
+              build
+          elif [[ -n "$project_path" ]]; then
+            xcodebuild -list -project "$project_path"
+            xcodebuild \
+              -project "$project_path" \
+              -scheme "$IOS_SCHEME" \
+              -configuration Release \
+              -sdk iphoneos \
+              -destination 'generic/platform=iOS' \
+              -derivedDataPath "$derived_data" \
+              CODE_SIGN_IDENTITY="" \
+              CODE_SIGNING_REQUIRED=NO \
+              CODE_SIGNING_ALLOWED=NO \
+              build
+          else
+            echo "No .xcworkspace or .xcodeproj found under $IOS_PROJECT_DIR." >&2
+            exit 1
+          fi
+
+          app_path="$(find "$derived_data/Build/Products/Release-iphoneos" -maxdepth 1 -type d -name '*.app' -print -quit)"
+          if [[ -z "$app_path" ]]; then
+            echo "xcodebuild completed without producing an iOS .app." >&2
+            exit 1
+          fi
+
+          package_root="$RUNNER_TEMP/VRSchoolIPARoot"
+          mkdir -p "$package_root/Payload"
+          ditto "$app_path" "$package_root/Payload/$(basename "$app_path")"
+          ditto -c -k --sequesterRsrc --keepParent "$package_root/Payload" "$GITHUB_WORKSPACE/App.ipa"
+          test -s "$GITHUB_WORKSPACE/App.ipa"
+
+      - name: Upload unsigned IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: VRSchool-unsigned-ipa
+          path: App.ipa
+          if-no-files-found: error
+          retention-days: 7
