@@ -95,27 +95,47 @@ jobs:
             exit 1
           fi
 
-          # Unity 6000.6 may place UnityRuntime.framework in the built app.
-          # Remove it only when its executable is confirmed to be a static archive.
-          # Keep the copy in Build/iOS: Xcode needs it while linking.
+          # Xcode may inject a codeless UnityRuntime stub into the app.
+          # Keep the Xcode export intact; remove only the final app copy when
+          # no app executable links to it. Fail closed if inspection is incomplete.
           runtime_framework="$app_path/Frameworks/UnityRuntime.framework"
           if [[ -d "$runtime_framework" ]]; then
-            echo "--- UnityRuntime.framework contents ---"
-            ls -laR "$runtime_framework" | head -60 || true
-            runtime_binary="$runtime_framework/UnityRuntime"
-            if [[ ! -f "$runtime_binary" ]]; then
-              echo "UnityRuntime.framework exists but its executable is missing; refusing to remove it." >&2
-              exit 1
+            app_executable_name="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$app_path/Info.plist" 2>/dev/null || true)"
+            referenced=0
+            binaries=("$app_path/Frameworks/UnityFramework.framework/UnityFramework")
+
+            if [[ -z "$app_executable_name" ]]; then
+              echo "Could not read CFBundleExecutable; keeping UnityRuntime.framework."
+              referenced=1
+            else
+              binaries+=("$app_path/$app_executable_name")
             fi
 
-            binary_type="$(file -b "$runtime_binary")"
-            echo "UnityRuntime binary type: $binary_type"
-            if echo "$binary_type" | grep -qi "current ar archive"; then
-              echo "Confirmed static archive; removing embedded app copy before IPA packaging."
+            for binary in "${binaries[@]}"; do
+              if [[ ! -f "$binary" ]]; then
+                echo "Expected app binary not found: $binary; keeping UnityRuntime.framework."
+                referenced=1
+                continue
+              fi
+
+              echo "--- otool -L $binary ---"
+              if ! dependencies="$(otool -L "$binary" 2>&1)"; then
+                echo "$dependencies"
+                echo "Could not inspect $binary; keeping UnityRuntime.framework."
+                referenced=1
+                continue
+              fi
+              echo "$dependencies"
+              if grep -q "UnityRuntime" <<< "$dependencies"; then
+                referenced=1
+              fi
+            done
+
+            if [[ "$referenced" == "0" ]]; then
+              echo "No app executable links UnityRuntime; removing embedded app copy."
               rm -rf "$runtime_framework"
             else
-              echo "Not confirmed as a static archive; keeping framework in app."
-              otool -L "$runtime_binary" || true
+              echo "UnityRuntime is linked or could not be checked; keeping framework."
             fi
           else
             echo "No embedded UnityRuntime.framework found; nothing to remove."
