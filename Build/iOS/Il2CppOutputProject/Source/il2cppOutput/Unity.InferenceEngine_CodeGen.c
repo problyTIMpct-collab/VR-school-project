@@ -18964,8 +18964,8 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[1296] =
 };
 static const Il2CppTokenIndexMethodTuple s_reversePInvokeIndices[2] = 
 {
-	{ 0x06000A98, 81,  (void**)&ConvJob_CanUseDepthwiseConvKernel_m3703623230842743FF63CC6E441B3A974A76C611_RuntimeMethod_var, 0 },
-	{ 0x06000A9B, 82,  (void**)&ConvJob_CanUseDepthwiseConvKernelU24BurstManaged_mDC8E5E10CEA15E79250DDFD1E6D891FDA9BC9243_RuntimeMethod_var, 0 },
+	{ 0x06000A98, 71,  (void**)&ConvJob_CanUseDepthwiseConvKernel_m3703623230842743FF63CC6E441B3A974A76C611_RuntimeMethod_var, 0 },
+	{ 0x06000A9B, 72,  (void**)&ConvJob_CanUseDepthwiseConvKernelU24BurstManaged_mDC8E5E10CEA15E79250DDFD1E6D891FDA9BC9243_RuntimeMethod_var, 0 },
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_InferenceEngine_CodeGenModule;
 const Il2CppCodeGenModule g_Unity_InferenceEngine_CodeGenModule = 

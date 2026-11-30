@@ -3,6 +3,12 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_Scripting();
 	RegisterModule_Scripting();
 
+	void RegisterModule_Mathematics();
+	RegisterModule_Mathematics();
+
+	void RegisterModule_Core();
+	RegisterModule_Core();
+
 	void RegisterModule_Animation();
 	RegisterModule_Animation();
 
@@ -12,11 +18,8 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_Burst();
 	RegisterModule_Burst();
 
-	void RegisterModule_Core();
-	RegisterModule_Core();
-
-	void RegisterModule_ContentLoad();
-	RegisterModule_ContentLoad();
+	void RegisterModule_GameCenter();
+	RegisterModule_GameCenter();
 
 	void RegisterModule_GraphicsStateCollectionSerializer();
 	RegisterModule_GraphicsStateCollectionSerializer();
@@ -24,14 +27,8 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_HierarchyCore();
 	RegisterModule_HierarchyCore();
 
-	void RegisterModule_IMGUI();
-	RegisterModule_IMGUI();
-
 	void RegisterModule_ImageConversion();
 	RegisterModule_ImageConversion();
-
-	void RegisterModule_GameCenter();
-	RegisterModule_GameCenter();
 
 	void RegisterModule_Input();
 	RegisterModule_Input();
@@ -45,8 +42,11 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_JSONSerialize();
 	RegisterModule_JSONSerialize();
 
-	void RegisterModule_Mathematics();
-	RegisterModule_Mathematics();
+	void RegisterModule_ContentLoad();
+	RegisterModule_ContentLoad();
+
+	void RegisterModule_IMGUI();
+	RegisterModule_IMGUI();
 
 	void RegisterModule_ManagedKernel();
 	RegisterModule_ManagedKernel();
@@ -54,23 +54,20 @@ extern "C" void RegisterStaticallyLinkedModulesGranular()
 	void RegisterModule_Physics();
 	RegisterModule_Physics();
 
+	void RegisterModule_PhysicsBackendPhysX();
+	RegisterModule_PhysicsBackendPhysX();
+
 	void RegisterModule_PhysicsCore2D();
 	RegisterModule_PhysicsCore2D();
 
 	void RegisterModule_Physics2D();
 	RegisterModule_Physics2D();
 
-	void RegisterModule_PhysicsBackendPhysX();
-	RegisterModule_PhysicsBackendPhysX();
-
 	void RegisterModule_Properties();
 	RegisterModule_Properties();
 
 	void RegisterModule_RuntimeInitializeOnLoadManagerInitializer();
 	RegisterModule_RuntimeInitializeOnLoadManagerInitializer();
-
-	void RegisterModule_ScreenCapture();
-	RegisterModule_ScreenCapture();
 
 	void RegisterModule_Subsystems();
 	RegisterModule_Subsystems();
@@ -172,7 +169,6 @@ class ResourceManager; template <> void RegisterUnityClass<ResourceManager>(cons
 class RuntimeInitializeOnLoadManager; template <> void RegisterUnityClass<RuntimeInitializeOnLoadManager>(const char*);
 class Shader; template <> void RegisterUnityClass<Shader>(const char*);
 class ShaderNameRegistry; template <> void RegisterUnityClass<ShaderNameRegistry>(const char*);
-class ShaderVariantCollection; template <> void RegisterUnityClass<ShaderVariantCollection>(const char*);
 class Skybox; template <> void RegisterUnityClass<Skybox>(const char*);
 class SortingGroup; template <> void RegisterUnityClass<SortingGroup>(const char*);
 class Sprite; template <> void RegisterUnityClass<Sprite>(const char*);
@@ -213,7 +209,7 @@ void RegisterAllClasses()
 {
 void RegisterBuiltinTypes();
 RegisterBuiltinTypes();
-	//Total: 93 non stripped classes
+	//Total: 92 non stripped classes
 	//0. AnimationClip
 	RegisterUnityClass<AnimationClip>("Animation");
 	//1. Animator
@@ -328,77 +324,75 @@ RegisterBuiltinTypes();
 	RegisterUnityClass<Shader>("Core");
 	//56. ShaderNameRegistry
 	RegisterUnityClass<ShaderNameRegistry>("Core");
-	//57. ShaderVariantCollection
-	RegisterUnityClass<ShaderVariantCollection>("Core");
-	//58. Skybox
+	//57. Skybox
 	RegisterUnityClass<Skybox>("Core");
-	//59. SortingGroup
+	//58. SortingGroup
 	RegisterUnityClass<SortingGroup>("Core");
-	//60. Sprite
+	//59. Sprite
 	RegisterUnityClass<Sprite>("Core");
-	//61. SpriteAtlas
+	//60. SpriteAtlas
 	RegisterUnityClass<SpriteAtlas>("Core");
-	//62. SpriteRenderer
+	//61. SpriteRenderer
 	RegisterUnityClass<SpriteRenderer>("Core");
-	//63. TagManager
+	//62. TagManager
 	RegisterUnityClass<TagManager>("Core");
-	//64. TextAsset
+	//63. TextAsset
 	RegisterUnityClass<TextAsset>("Core");
-	//65. Texture
+	//64. Texture
 	RegisterUnityClass<Texture>("Core");
-	//66. Texture2D
+	//65. Texture2D
 	RegisterUnityClass<Texture2D>("Core");
-	//67. Texture2DArray
+	//66. Texture2DArray
 	RegisterUnityClass<Texture2DArray>("Core");
-	//68. Texture3D
+	//67. Texture3D
 	RegisterUnityClass<Texture3D>("Core");
-	//69. TimeManager
+	//68. TimeManager
 	RegisterUnityClass<TimeManager>("Core");
-	//70. Transform
+	//69. Transform
 	RegisterUnityClass<Transform>("Core");
-	//71. BoxCollider
+	//70. BoxCollider
 	RegisterUnityClass<BoxCollider>("Physics");
-	//72. Collider
+	//71. Collider
 	RegisterUnityClass<Collider>("Physics");
-	//73. MeshCollider
+	//72. MeshCollider
 	RegisterUnityClass<MeshCollider>("Physics");
-	//74. PhysicsManager
+	//73. PhysicsManager
 	RegisterUnityClass<PhysicsManager>("Physics");
-	//75. Rigidbody
+	//74. Rigidbody
 	RegisterUnityClass<Rigidbody>("Physics");
-	//76. SphereCollider
+	//75. SphereCollider
 	RegisterUnityClass<SphereCollider>("Physics");
-	//77. Physics2DSettings
+	//76. Physics2DSettings
 	RegisterUnityClass<Physics2DSettings>("Physics2D");
-	//78. PhysicsCoreProjectSettings2D
+	//77. PhysicsCoreProjectSettings2D
 	RegisterUnityClass<PhysicsCoreProjectSettings2D>("PhysicsCore2D");
-	//79. Font
+	//78. Font
 	RegisterUnityClass<TextRendering::Font>("TextRendering");
-	//80. TextMesh
+	//79. TextMesh
 	RegisterUnityClass<TextRenderingPrivate::TextMesh>("TextRendering");
-	//81. Canvas
+	//80. Canvas
 	RegisterUnityClass<UI::Canvas>("UI");
-	//82. CanvasGroup
+	//81. CanvasGroup
 	RegisterUnityClass<UI::CanvasGroup>("UI");
-	//83. CanvasRenderer
+	//82. CanvasRenderer
 	RegisterUnityClass<UI::CanvasRenderer>("UI");
-	//84. PanelRenderer
+	//83. PanelRenderer
 	RegisterUnityClass<PanelRenderer>("UIElements");
-	//85. UIAnimationBinder
+	//84. UIAnimationBinder
 	RegisterUnityClass<UIAnimationBinder>("UIElements");
-	//86. UIAnimationClip
+	//85. UIAnimationClip
 	RegisterUnityClass<UIAnimationClip>("UIElements");
-	//87. UIRenderer
+	//86. UIRenderer
 	RegisterUnityClass<UIRenderer>("UIElements");
-	//88. VFXManager
+	//87. VFXManager
 	RegisterUnityClass<VFXManager>("VFX");
-	//89. VFXRenderer
+	//88. VFXRenderer
 	RegisterUnityClass<VFXRenderer>("VFX");
-	//90. VisualEffect
+	//89. VisualEffect
 	RegisterUnityClass<VisualEffect>("VFX");
-	//91. VisualEffectAsset
+	//90. VisualEffectAsset
 	RegisterUnityClass<VisualEffectAsset>("VFX");
-	//92. VisualEffectObject
+	//91. VisualEffectObject
 	RegisterUnityClass<VisualEffectObject>("VFX");
 
 }

@@ -30,6 +30,10 @@
     <true />
     <key>NSCameraUsageDescription</key>
     <string>Camera access is used only to scan the Cardboard viewer QR code and for optional facial controls.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Micro được dùng trong lượt nói để nhận diện bài thuyết trình.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Giọng nói được gửi đến dịch vụ Nhận diện giọng nói của Apple để hiển thị bản chép lời.</string>
     <key>UIApplicationSceneManifest</key>
     <dict>
       <key>UIApplicationSupportsMultipleScenes</key>
