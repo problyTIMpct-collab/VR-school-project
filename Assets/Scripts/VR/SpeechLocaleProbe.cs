@@ -7,7 +7,9 @@ using UnityEngine.InputSystem;
 /// <summary>Small iOS-only experiment: feed one spoken turn to vi-VN and en-US Speech tasks.</summary>
 public sealed class SpeechLocaleProbe : MonoBehaviour
 {
+#if UNITY_EDITOR
     [SerializeField] private bool editorSimulation = true;
+#endif
     [SerializeField] private float panelDistance = 1.25f;
     [SerializeField] private float controlButtonHeight = -0.48f;
     private static readonly ConcurrentQueue<string> Events = new ConcurrentQueue<string>();
@@ -210,7 +212,7 @@ public sealed class SpeechLocaleProbe : MonoBehaviour
     private void OnDestroy()
     {
 #if UNITY_IOS && !UNITY_EDITOR
-        if (recording) SpeechProbeStop();
+        if (recording || awaitingFinal) SpeechProbeStop(turnId);
 #endif
     }
 }

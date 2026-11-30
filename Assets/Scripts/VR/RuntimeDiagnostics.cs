@@ -40,7 +40,7 @@ public sealed class RuntimeDiagnostics : MonoBehaviour
         EnsureStyles();
 
         Camera cam = Camera.main;
-        ClassroomSceneBuilder builder = FindObjectOfType<ClassroomSceneBuilder>();
+        ClassroomSceneBuilder builder = UnityEngine.Object.FindAnyObjectByType<ClassroomSceneBuilder>();
         StringBuilder report = new StringBuilder();
         report.AppendLine("VR CLASSROOM DIAGNOSTICS");
         report.AppendLine("Scene: " + SceneManager.GetActiveScene().name);
