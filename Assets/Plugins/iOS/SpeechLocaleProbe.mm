@@ -129,11 +129,7 @@ extern "C" void SpeechProbeStart(int64_t turn, const char *objectName, const cha
                         taskEn = [probeEn recognitionTaskWithRequest:requestEn resultHandler:^(SFSpeechRecognitionResult *r, NSError *e) {
                             dispatch_async(dispatch_get_main_queue(), ^{ if (activeTurn != turn || (!probeStarting && !probeRunning && !probeStopping)) return; if (r) SendResult(@"en-US", r, SupportsOnDevice(probeEn)); if (e) MarkLocaleError(@"en-US", e); });
                         }];
-                        @try {
-                            [input installTapOnBus:0 bufferSize:1024 format:format block:^(AVAudioPCMBuffer *buffer, AVAudioTime *when) { [requestVi appendAudioPCMBuffer:buffer]; [requestEn appendAudioPCMBuffer:buffer]; }];
-                        } @catch (NSException *exception) {
-                            CleanupAudio(YES); FailStart([NSString stringWithFormat:@"Không gắn được micro: %@", exception.reason ?: @"lỗi định dạng"]); return;
-                        }
+                        [input installTapOnBus:0 bufferSize:1024 format:format block:^(AVAudioPCMBuffer *buffer, AVAudioTime *when) { [requestVi appendAudioPCMBuffer:buffer]; [requestEn appendAudioPCMBuffer:buffer]; }];
                         probeStarting = NO; probeRunning = YES;
                         if (![probeEngine startAndReturnError:&error]) { CleanupAudio(YES); FailStart(error.localizedDescription); return; }
                         ProbeSend(@"started", @{@"viSupportsOnDevice": @(SupportsOnDevice(probeVi)), @"enSupportsOnDevice": @(SupportsOnDevice(probeEn))});
