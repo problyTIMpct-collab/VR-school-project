@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Text;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.XR.Management;
 
@@ -11,7 +12,8 @@ public sealed class RuntimeDiagnostics : MonoBehaviour
     private readonly Queue<string> recentMessages = new Queue<string>();
     private GUIStyle panelStyle;
     private GUIStyle textStyle;
-    private bool visible = true;
+    // Keep diagnostics out of the VR view by default. Press F9 in the Editor to show it.
+    private bool visible;
     private string lastMessage = "No runtime errors captured.";
     private int capturedErrors;
 
@@ -29,7 +31,7 @@ public sealed class RuntimeDiagnostics : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.F9)) visible = !visible;
+        if (Keyboard.current != null && Keyboard.current.f9Key.wasPressedThisFrame) visible = !visible;
     }
 
     private void OnGUI()
