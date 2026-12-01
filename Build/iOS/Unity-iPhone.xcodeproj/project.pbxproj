@@ -94,7 +94,6 @@
 		826E40C67FAA509B29A0EFA3 /* IUnityGraphics.h in Headers */ = {isa = PBXBuildFile; fileRef = 30347B5D7991A325732A4F10 /* IUnityGraphics.h */; };
 		8321354FA060C9ECB1DC1DE3 /* CrashReporter.mm in Sources */ = {isa = PBXBuildFile; fileRef = 763179B1AACCF540DEDCD1F1 /* CrashReporter.mm */; };
 		8651D6D6B3EF75C02B972092 /* CMVideoSampling.h in Headers */ = {isa = PBXBuildFile; fileRef = 76276A0F773EC6BD59486097 /* CMVideoSampling.h */; };
-		87DB4288858FC43C450DE544 /* Speech.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F9A44F99A967B21DB3CFAFDB /* Speech.framework */; };
 		89F441207B7B11C00A565C76 /* RenderPluginDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 545C2725D520C9091BC28AFB /* RenderPluginDelegate.mm */; };
 		8AB9A92456A9116A6C2ED30A /* GfxPluginCardboard.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 9A85ED1132C5F237ADA6ECD2 /* GfxPluginCardboard.a */; };
 		8B87E05590AF399F14C303A5 /* SpeechLocaleProbe.mm in Sources */ = {isa = PBXBuildFile; fileRef = 26813E405F73624ECF2CDFBF /* SpeechLocaleProbe.mm */; };
@@ -142,6 +141,7 @@
 		D278DEC80B1DCB2D5A57519E /* CameraCapture.h in Headers */ = {isa = PBXBuildFile; fileRef = 388F104DCF476E1CC9A03DD9 /* CameraCapture.h */; };
 		D75945DA0A252832D1F079F7 /* UnityTrampolineCompatibility.h in Headers */ = {isa = PBXBuildFile; fileRef = 86FE9E686EDE3B8F5FFD6F86 /* UnityTrampolineCompatibility.h */; };
 		D7C2D97F0F5BA8BF5205A09C /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 830B5C100E5ED4C100C7819F /* UIKit.framework */; };
+		D9A9406C911947E4C8BF92FA /* Speech.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A49B4E1FBE6189AD8E744BBF /* Speech.framework */; };
 		DB947739ECFB8391233D9D66 /* KeyboardViews+iOS+Glass.mm in Sources */ = {isa = PBXBuildFile; fileRef = F1C1E251267F9E469070DDC9 /* KeyboardViews+iOS+Glass.mm */; };
 		DED3EE44063AC8C1D0C62103 /* libAppUINativePlugin.a in Frameworks */ = {isa = PBXBuildFile; fileRef = E4974C1ACA92A98AC848EE46 /* libAppUINativePlugin.a */; };
 		E1553120720B6BD941D137C1 /* UnityView+iOS.h in Headers */ = {isa = PBXBuildFile; fileRef = F2C7D0D55589551423C252C7 /* UnityView+iOS.h */; };
@@ -668,6 +668,7 @@
 		A4591E5013E0219646DFFBD4 /* UnityEngine.GameCenterModule.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = UnityEngine.GameCenterModule.cpp; path = Il2CppOutputProject/Source/il2cppOutput/UnityEngine.GameCenterModule.cpp; sourceTree = SOURCE_ROOT; };
 		A468170C27AF3CE1F9140010 /* KeyboardViews.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = KeyboardViews.h; path = Classes/UI/KeyboardViews.h; sourceTree = SOURCE_ROOT; };
 		A4767FE114F86762B4501748 /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+		A49B4E1FBE6189AD8E744BBF /* Speech.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Speech.framework; path = System/Library/Frameworks/Speech.framework; sourceTree = SDKROOT; };
 		A504EDDC3C17119152F24F7F /* GenericMethods__3.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = GenericMethods__3.cpp; path = Il2CppOutputProject/Source/il2cppOutput/GenericMethods__3.cpp; sourceTree = SOURCE_ROOT; };
 		A529073209F33C97235B86E2 /* UnityEngine.ScriptingModule_CodeGen.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = UnityEngine.ScriptingModule_CodeGen.c; path = Il2CppOutputProject/Source/il2cppOutput/UnityEngine.ScriptingModule_CodeGen.c; sourceTree = SOURCE_ROOT; };
 		A5EB0B040435FD47FAA15EAA /* KeyboardViews+iOS.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "KeyboardViews+iOS.h"; path = "Classes/UI/KeyboardViews+iOS.h"; sourceTree = SOURCE_ROOT; };
@@ -898,7 +899,6 @@
 		F8172753A892F475BF1D759D /* Unity.InferenceEngine__12.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Unity.InferenceEngine__12.cpp; path = Il2CppOutputProject/Source/il2cppOutput/Unity.InferenceEngine__12.cpp; sourceTree = SOURCE_ROOT; };
 		F848B392DAA96A64C479853F /* Generics__52.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Generics__52.cpp; path = Il2CppOutputProject/Source/il2cppOutput/Generics__52.cpp; sourceTree = SOURCE_ROOT; };
 		F95D837157339CB183E2FC76 /* System.Data__8.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = System.Data__8.cpp; path = Il2CppOutputProject/Source/il2cppOutput/System.Data__8.cpp; sourceTree = SOURCE_ROOT; };
-		F9A44F99A967B21DB3CFAFDB /* Speech.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Speech.framework; path = System/Library/Frameworks/Speech.framework; sourceTree = SDKROOT; };
 		F9F1230E7B00F6B2FFC7A8EB /* UnityEngine.Physics2DModule.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = UnityEngine.Physics2DModule.cpp; path = Il2CppOutputProject/Source/il2cppOutput/UnityEngine.Physics2DModule.cpp; sourceTree = SOURCE_ROOT; };
 		FA5CF3045C270E3EC6F027AB /* Il2CppCCFieldValuesTable.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = Il2CppCCFieldValuesTable.c; path = Il2CppOutputProject/Source/il2cppOutput/Il2CppCCFieldValuesTable.c; sourceTree = SOURCE_ROOT; };
 		FAA2E88DA984D6D226870B21 /* System.Data__4.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = System.Data__4.cpp; path = Il2CppOutputProject/Source/il2cppOutput/System.Data__4.cpp; sourceTree = SOURCE_ROOT; };
@@ -977,7 +977,7 @@
 				AF9F28A309F0FAA279679515 /* GLKit.framework in Frameworks */,
 				99BE28AF40188E58CDE6168B /* MetalKit.framework in Frameworks */,
 				574A8D1BFDF4103B13A6538A /* GameController.framework in Frameworks */,
-				87DB4288858FC43C450DE544 /* Speech.framework in Frameworks */,
+				D9A9406C911947E4C8BF92FA /* Speech.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1108,7 +1108,7 @@
 				830B5C100E5ED4C100C7819F /* UIKit.framework */,
 				7B079BAA2E828D2B00C8A203 /* UnityRuntime.framework */,
 				9D0A618A21BFE7F30094DC33 /* libiconv.2.tbd */,
-				F9A44F99A967B21DB3CFAFDB /* Speech.framework */,
+				A49B4E1FBE6189AD8E744BBF /* Speech.framework */,
 			);
 			path = Frameworks;
 			sourceTree = "<group>";
